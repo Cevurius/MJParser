@@ -1,0 +1,65 @@
+INFO  13:08:23,084 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:08:23,160 - #2 program
+INFO  13:08:23,160 - #46 test301
+INFO  13:08:23,161 - #3 {
+INFO  13:08:23,162 - #13 void
+INFO  13:08:23,164 - #46 main
+INFO  13:08:23,164 - #11 (
+INFO  13:08:23,164 - #12 )
+INFO  13:08:23,164 - #3 {
+INFO  13:08:23,167 - #22 print
+INFO  13:08:23,169 - #11 (
+INFO  13:08:23,169 - #28 -
+INFO  13:08:23,170 - #43 3
+INFO  13:08:23,170 - #12 )
+INFO  13:08:23,172 - #6 ;
+INFO  13:08:23,172 - #4 }
+INFO  13:08:23,172 - #4 }
+INFO  13:08:23,178 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr_addop(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_m(
+                      ) [Unary_m]
+                      FactorSub_n(
+                       3
+                      ) [FactorSub_n]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr_addop]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  13:08:23,178 - =====================================================================
+INFO  13:08:23,215 - =====================================================================
+INFO  13:08:23,217 - Parsiranje uspesno zavrseno!

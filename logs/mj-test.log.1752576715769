@@ -1,0 +1,60 @@
+INFO  12:51:48,448 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:51:48,484 - #2 program
+INFO  12:51:48,485 - #46 test301
+INFO  12:51:48,485 - #5 const
+INFO  12:51:48,485 - #46 main
+INFO  12:51:48,485 - #46 pi
+INFO  12:51:48,487 - #7 =
+INFO  12:51:48,487 - #43 3
+INFO  12:51:48,487 - #6 ;
+INFO  12:51:48,488 - #3 {
+INFO  12:51:48,488 - #13 void
+INFO  12:51:48,489 - #46 main
+INFO  12:51:48,490 - #11 (
+INFO  12:51:48,490 - #12 )
+INFO  12:51:48,490 - #3 {
+INFO  12:51:48,491 - #4 }
+INFO  12:51:48,492 - #4 }
+INFO  12:51:48,493 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    ConDecList(
+      Type(
+       main
+      ) [Type]
+      ConDec(
+       pi
+        Constant_n(
+         3
+        ) [Constant_n]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  12:51:48,503 - =====================================================================
+ERROR 12:51:48,509 - Nepostojeci tip: main na liniji 3
+INFO  12:51:48,509 - =====================================================================
+ERROR 12:51:48,509 - Parsiranje NIJE uspesno zavrseno!

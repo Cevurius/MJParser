@@ -1,0 +1,131 @@
+INFO  12:27:12,663 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:27:12,704 - #2 program
+INFO  12:27:12,704 - #46 test301
+INFO  12:27:12,705 - #46 set
+INFO  12:27:12,705 - #46 a
+INFO  12:27:12,706 - #6 ;
+INFO  12:27:12,706 - #3 {
+INFO  12:27:12,706 - #13 void
+INFO  12:27:12,707 - #46 main
+INFO  12:27:12,707 - #11 (
+INFO  12:27:12,707 - #12 )
+INFO  12:27:12,707 - #46 int
+INFO  12:27:12,708 - #46 x
+INFO  12:27:12,708 - #6 ;
+INFO  12:27:12,708 - #46 int
+INFO  12:27:12,708 - #46 b
+INFO  12:27:12,708 - #9 [
+INFO  12:27:12,708 - #10 ]
+INFO  12:27:12,708 - #6 ;
+INFO  12:27:12,708 - #46 char
+INFO  12:27:12,708 - #46 x
+INFO  12:27:12,708 - #6 ;
+INFO  12:27:12,708 - #3 {
+INFO  12:27:12,709 - #22 print
+INFO  12:27:12,709 - #11 (
+INFO  12:27:12,709 - #46 x
+INFO  12:27:12,710 - #12 )
+INFO  12:27:12,711 - #6 ;
+INFO  12:27:12,711 - #4 }
+INFO  12:27:12,711 - #4 }
+INFO  12:27:12,713 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       a
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_r(
+            VarDecListRec_e(
+            ) [VarDecListRec_e]
+            VarDecList(
+              Type(
+               int
+              ) [Type]
+              VarDec_v(
+               x
+              ) [VarDec_v]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecList]
+          ) [VarDecListRec_r]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_arr(
+             b
+            ) [VarDec_arr]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           char
+          ) [Type]
+          VarDec_v(
+           x
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr_addop(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_var(
+                        Designator_full(
+                         x
+                          DesignatorArray_e(
+                          ) [DesignatorArray_e]
+                        ) [Designator_full]
+                      ) [FactorSub_var]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr_addop]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  12:27:12,713 - =====================================================================
+ERROR 12:27:12,721 - Dvostruka definicija konstante: x na liniji 9
+INFO  12:27:12,722 - =====================================================================
+ERROR 12:27:12,722 - Parsiranje NIJE uspesno zavrseno!

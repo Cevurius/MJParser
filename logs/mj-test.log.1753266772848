@@ -1,0 +1,212 @@
+INFO  12:32:42,216 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:32:42,283 - #2 program
+INFO  12:32:42,284 - #46 test301
+INFO  12:32:42,284 - #3 {
+INFO  12:32:42,285 - #46 int
+INFO  12:32:42,286 - #46 square
+INFO  12:32:42,287 - #11 (
+INFO  12:32:42,287 - #46 int
+INFO  12:32:42,287 - #46 x
+INFO  12:32:42,287 - #8 ,
+INFO  12:32:42,288 - #46 int
+INFO  12:32:42,288 - #46 y
+INFO  12:32:42,288 - #12 )
+INFO  12:32:42,289 - #3 {
+INFO  12:32:42,290 - #20 return
+INFO  12:32:42,291 - #46 x
+INFO  12:32:42,293 - #29 *
+INFO  12:32:42,295 - #46 y
+INFO  12:32:42,296 - #6 ;
+INFO  12:32:42,297 - #4 }
+INFO  12:32:42,297 - #13 void
+INFO  12:32:42,298 - #46 main
+INFO  12:32:42,298 - #11 (
+INFO  12:32:42,299 - #12 )
+INFO  12:32:42,299 - #46 int
+INFO  12:32:42,299 - #46 a
+INFO  12:32:42,299 - #9 [
+INFO  12:32:42,299 - #10 ]
+INFO  12:32:42,300 - #6 ;
+INFO  12:32:42,300 - #46 int
+INFO  12:32:42,301 - #46 result
+INFO  12:32:42,301 - #6 ;
+INFO  12:32:42,301 - #46 int
+INFO  12:32:42,301 - #46 x
+INFO  12:32:42,301 - #6 ;
+INFO  12:32:42,302 - #3 {
+INFO  12:32:42,302 - #46 result
+INFO  12:32:42,302 - #7 =
+INFO  12:32:42,302 - #46 square
+INFO  12:32:42,303 - #25 map
+INFO  12:32:42,303 - #46 a
+INFO  12:32:42,303 - #6 ;
+INFO  12:32:42,304 - #4 }
+INFO  12:32:42,304 - #4 }
+INFO  12:32:42,311 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDecList_r(
+      MethodDeclList_e(
+      ) [MethodDeclList_e]
+      MethodDecl(
+        MethodSignature(
+          MethodType_t(
+            Type(
+             int
+            ) [Type]
+           square
+          ) [MethodType_t]
+          FormParsList_r(
+            FormPars_p(
+              Type(
+               int
+              ) [Type]
+             x
+            ) [FormPars_p]
+            FormParsMore_r(
+              FormPars_p(
+                Type(
+                 int
+                ) [Type]
+               y
+              ) [FormPars_p]
+              FormParsMore_e(
+              ) [FormParsMore_e]
+            ) [FormParsMore_r]
+          ) [FormParsList_r]
+        ) [MethodSignature]
+        VarDecListRec_e(
+        ) [VarDecListRec_e]
+        StatementList_r(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ss(
+            SingleStatement_return2(
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_mul(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_var(
+                            Designator_var(
+                             x
+                            ) [Designator_var]
+                          ) [FactorSub_var]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                      Mulop_mul(
+                      ) [Mulop_mul]
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_var(
+                          Designator_var(
+                           y
+                          ) [Designator_var]
+                        ) [FactorSub_var]
+                      ) [Factor]
+                    ) [MulopFactorList_mul]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [SingleStatement_return2]
+          ) [Statement_ss]
+        ) [StatementList_r]
+      ) [MethodDecl]
+    ) [MethodDecList_r]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_r(
+            VarDecListRec_e(
+            ) [VarDecListRec_e]
+            VarDecList(
+              Type(
+               int
+              ) [Type]
+              VarDec_arr(
+               a
+              ) [VarDec_arr]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecList]
+          ) [VarDecListRec_r]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             result
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_v(
+           x
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator_var(
+               result
+              ) [Designator_var]
+              Assignop(
+              ) [Assignop]
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_map(
+                          Designator_var(
+                           square
+                          ) [Designator_var]
+                          Designator_var(
+                           a
+                          ) [Designator_var]
+                        ) [FactorSub_map]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  12:32:42,312 - =====================================================================
+ERROR 12:32:42,320 - Funkcija u 'map' izrazu mora imati jedan int parametar i da vraca int na liniji 16
+ERROR 12:32:42,330 - Neadekvatna dodela vrednosti u promenljivu: resultprvi: 0 drugi: 1 na liniji 16
+INFO  12:32:42,330 - =====================================================================
+ERROR 12:32:42,330 - Parsiranje NIJE uspesno zavrseno!

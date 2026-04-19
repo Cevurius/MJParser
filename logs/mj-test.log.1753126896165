@@ -1,0 +1,57 @@
+INFO  21:41:26,642 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  21:41:26,687 - #2 program
+INFO  21:41:26,687 - #46 test301
+INFO  21:41:26,687 - #46 set
+INFO  21:41:26,688 - #46 a
+INFO  21:41:26,688 - #6 ;
+INFO  21:41:26,688 - #3 {
+INFO  21:41:26,688 - #46 char
+INFO  21:41:26,689 - #46 main
+INFO  21:41:26,689 - #11 (
+INFO  21:41:26,689 - #12 )
+INFO  21:41:26,689 - #3 {
+INFO  21:41:26,690 - #4 }
+INFO  21:41:26,690 - #4 }
+INFO  21:41:26,692 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       a
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_t(
+          Type(
+           char
+          ) [Type]
+         main
+        ) [MethodType_t]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  21:41:26,692 - =====================================================================
+ERROR 21:41:26,696 - Main metoda ne postoji ili nije adekvatna! na liniji 1
+INFO  21:41:26,696 - =====================================================================
+ERROR 21:41:26,696 - Parsiranje NIJE uspesno zavrseno!

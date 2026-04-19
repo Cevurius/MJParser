@@ -1,0 +1,200 @@
+INFO  14:59:22,179 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:59:22,257 - #2 program
+INFO  14:59:22,258 - #46 test301
+INFO  14:59:22,258 - #5 const
+INFO  14:59:22,261 - #46 int
+INFO  14:59:22,261 - #46 nula
+INFO  14:59:22,262 - #7 =
+INFO  14:59:22,262 - #43 0
+INFO  14:59:22,262 - #6 ;
+INFO  14:59:22,303 - #46 int
+INFO  14:59:22,324 - #46 a
+INFO  14:59:22,324 - #9 [
+INFO  14:59:22,324 - #10 ]
+INFO  14:59:22,325 - #6 ;
+INFO  14:59:22,325 - #3 {
+INFO  14:59:22,327 - #13 void
+INFO  14:59:22,328 - #46 main
+INFO  14:59:22,328 - #11 (
+INFO  14:59:22,329 - #12 )
+INFO  14:59:22,329 - #46 set
+INFO  14:59:22,332 - #46 s
+INFO  14:59:22,332 - #6 ;
+INFO  14:59:22,333 - #3 {
+INFO  14:59:22,349 - #46 a
+INFO  14:59:22,350 - #7 =
+INFO  14:59:22,350 - #23 new
+INFO  14:59:22,352 - #46 int
+INFO  14:59:22,352 - #9 [
+INFO  14:59:22,354 - #43 4
+INFO  14:59:22,354 - #10 ]
+INFO  14:59:22,356 - #6 ;
+INFO  14:59:22,356 - #46 a
+INFO  14:59:22,357 - #9 [
+INFO  14:59:22,357 - #46 nula
+INFO  14:59:22,358 - #10 ]
+INFO  14:59:22,358 - #7 =
+INFO  14:59:22,359 - #43 11
+INFO  14:59:22,359 - #6 ;
+INFO  14:59:22,359 - #4 }
+INFO  14:59:22,360 - #4 }
+INFO  14:59:22,369 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_con(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDec(
+         nula
+          Constant_n(
+           0
+          ) [Constant_n]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecList]
+    ) [ConVarDecList_con]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDec_arr(
+       a
+      ) [VarDec_arr]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_e(
+        ) [VarDecListRec_e]
+        VarDecList(
+          Type(
+           set
+          ) [Type]
+          VarDec_v(
+           s
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_r(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ss(
+            SingleStatement_d(
+              DesignatorStatement_assign(
+                Designator_var(
+                 a
+                ) [Designator_var]
+                Assignop(
+                ) [Assignop]
+                Expr(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_new_array(
+                            Type(
+                             int
+                            ) [Type]
+                            Expr(
+                              AddopTermList_term(
+                                Term(
+                                  MulopFactorList_factor(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      FactorSub_n(
+                                       4
+                                      ) [FactorSub_n]
+                                    ) [Factor]
+                                  ) [MulopFactorList_factor]
+                                ) [Term]
+                              ) [AddopTermList_term]
+                            ) [Expr]
+                          ) [FactorSub_new_array]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [Expr]
+              ) [DesignatorStatement_assign]
+            ) [SingleStatement_d]
+          ) [Statement_ss]
+        ) [StatementList_r]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator_elem(
+                DesignatorArrayName(
+                 a
+                ) [DesignatorArrayName]
+                Expr(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_var(
+                            Designator_var(
+                             nula
+                            ) [Designator_var]
+                          ) [FactorSub_var]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [Expr]
+              ) [Designator_elem]
+              Assignop(
+              ) [Assignop]
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_n(
+                         11
+                        ) [FactorSub_n]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  14:59:22,371 - =====================================================================
+ERROR 14:59:22,385 - Neadekvatan promenljiva niza a na liniji 15
+ERROR 14:59:22,394 - Neadekvatna dodela vrednosti u promenljivu: noObj desni: 1 levi: 0 na liniji 15
+INFO  14:59:22,395 - =====================================================================
+ERROR 14:59:22,396 - Parsiranje NIJE uspesno zavrseno!

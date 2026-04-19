@@ -1,0 +1,104 @@
+INFO  21:48:15,054 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  21:48:15,094 - #2 program
+INFO  21:48:15,094 - #46 test301
+INFO  21:48:15,094 - #46 set
+INFO  21:48:15,095 - #46 a
+INFO  21:48:15,095 - #6 ;
+INFO  21:48:15,097 - #3 {
+INFO  21:48:15,098 - #13 void
+INFO  21:48:15,098 - #46 main
+INFO  21:48:15,098 - #11 (
+INFO  21:48:15,098 - #12 )
+INFO  21:48:15,098 - #46 int
+INFO  21:48:15,099 - #46 a
+INFO  21:48:15,099 - #6 ;
+INFO  21:48:15,099 - #46 int
+INFO  21:48:15,099 - #46 b
+INFO  21:48:15,099 - #9 [
+INFO  21:48:15,099 - #10 ]
+INFO  21:48:15,099 - #6 ;
+INFO  21:48:15,099 - #3 {
+INFO  21:48:15,100 - #46 addAll
+INFO  21:48:15,100 - #11 (
+INFO  21:48:15,100 - #12 )
+INFO  21:48:15,120 - #6 ;
+INFO  21:48:15,120 - #4 }
+INFO  21:48:15,120 - #4 }
+INFO  21:48:15,122 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       a
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             a
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_arr(
+           b
+          ) [VarDec_arr]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_meth(
+              Designator_full(
+               addAll
+                DesignatorArray_e(
+                ) [DesignatorArray_e]
+              ) [Designator_full]
+              ActParList_e(
+              ) [ActParList_e]
+            ) [DesignatorStatement_meth]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  21:48:15,123 - =====================================================================
+INFO  21:48:15,128 - =====================================================================
+INFO  21:48:15,128 - Parsiranje uspesno zavrseno!

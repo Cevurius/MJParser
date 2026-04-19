@@ -1,0 +1,90 @@
+INFO  21:29:24,000 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  21:29:24,041 - #2 program
+INFO  21:29:24,041 - #46 test301
+INFO  21:29:24,042 - #46 set
+INFO  21:29:24,043 - #46 a
+INFO  21:29:24,043 - #6 ;
+INFO  21:29:24,044 - #3 {
+INFO  21:29:24,044 - #13 void
+INFO  21:29:24,045 - #46 main
+INFO  21:29:24,045 - #11 (
+INFO  21:29:24,045 - #12 )
+INFO  21:29:24,046 - #46 int
+INFO  21:29:24,046 - #46 bodovi
+INFO  21:29:24,046 - #8 ,
+INFO  21:29:24,046 - #46 x
+INFO  21:29:24,046 - #6 ;
+INFO  21:29:24,047 - #46 int
+INFO  21:29:24,047 - #46 temp
+INFO  21:29:24,047 - #6 ;
+INFO  21:29:24,047 - #3 {
+INFO  21:29:24,047 - #4 }
+INFO  21:29:24,048 - #4 }
+INFO  21:29:24,051 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       a
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             bodovi
+            ) [VarDec_v]
+            VarDecMore_c(
+              VarDec_v(
+               x
+              ) [VarDec_v]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecMore_c]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_v(
+           temp
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  21:29:24,060 - =====================================================================
+INFO  21:29:24,066 - =====================================================================
+INFO  21:29:24,066 - Parsiranje uspesno zavrseno!

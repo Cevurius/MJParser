@@ -1,0 +1,90 @@
+INFO  12:46:13,652 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:46:13,775 - #2 program
+INFO  12:46:13,776 - #46 test301
+INFO  12:46:13,776 - #3 {
+INFO  12:46:13,779 - #13 void
+INFO  12:46:13,780 - #46 main
+INFO  12:46:13,781 - #11 (
+INFO  12:46:13,781 - #12 )
+INFO  12:46:13,782 - #3 {
+INFO  12:46:13,785 - #46 x
+INFO  12:46:13,786 - #7 =
+INFO  12:46:13,787 - #46 x
+INFO  12:46:13,790 - #9 [
+INFO  12:46:13,790 - #43 2
+INFO  12:46:13,790 - #10 ]
+INFO  12:46:13,794 - #6 ;
+INFO  12:46:13,795 - #4 }
+INFO  12:46:13,796 - #4 }
+INFO  12:46:13,804 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator_v(
+               x
+              ) [Designator_v]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_var(
+                          Designator_arr(
+                           x
+                            Expr_addop(
+                              AddopTermList_term(
+                                Term(
+                                  MulopFactorList_factor(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      FactorSub_n(
+                                       2
+                                      ) [FactorSub_n]
+                                    ) [Factor]
+                                  ) [MulopFactorList_factor]
+                                ) [Term]
+                              ) [AddopTermList_term]
+                            ) [Expr_addop]
+                          ) [Designator_arr]
+                        ) [FactorSub_var]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  12:46:13,814 - =====================================================================
+INFO  12:46:13,823 - =====================================================================
+INFO  12:46:13,824 - Parsiranje uspesno zavrseno!

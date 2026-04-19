@@ -1,0 +1,81 @@
+INFO  13:02:01,176 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:02:01,216 - #2 program
+INFO  13:02:01,216 - #46 test301
+INFO  13:02:01,217 - #5 const
+INFO  13:02:01,218 - #46 int
+INFO  13:02:01,218 - #46 pi
+INFO  13:02:01,218 - #7 =
+INFO  13:02:01,218 - #43 3
+INFO  13:02:01,219 - #6 ;
+INFO  13:02:01,219 - #5 const
+INFO  13:02:01,219 - #46 char
+INFO  13:02:01,219 - #46 pi
+INFO  13:02:01,219 - #7 =
+INFO  13:02:01,219 - #45 a
+INFO  13:02:01,219 - #6 ;
+INFO  13:02:01,220 - #3 {
+INFO  13:02:01,220 - #13 void
+INFO  13:02:01,220 - #46 main
+INFO  13:02:01,220 - #11 (
+INFO  13:02:01,220 - #12 )
+INFO  13:02:01,220 - #3 {
+INFO  13:02:01,221 - #4 }
+INFO  13:02:01,221 - #4 }
+INFO  13:02:01,233 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_con(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDec(
+         pi
+          Constant_n(
+           3
+          ) [Constant_n]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecList]
+    ) [ConVarDecList_con]
+    ConDecList(
+      Type(
+       char
+      ) [Type]
+      ConDec(
+       pi
+        Constant_c(
+         a
+        ) [Constant_c]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  13:02:01,233 - =====================================================================
+ERROR 13:02:01,237 - Dvostruka definicija konstante: pi na liniji 4
+INFO  13:02:01,238 - =====================================================================
+ERROR 13:02:01,238 - Parsiranje NIJE uspesno zavrseno!

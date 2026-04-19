@@ -1,0 +1,98 @@
+INFO  17:42:11,761 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:42:11,802 - #2 program
+INFO  17:42:11,802 - #46 test301
+INFO  17:42:11,802 - #5 const
+INFO  17:42:11,803 - #46 int
+INFO  17:42:11,803 - #46 pi
+INFO  17:42:11,803 - #7 =
+INFO  17:42:11,803 - #43 3
+INFO  17:42:11,805 - #6 ;
+INFO  17:42:11,805 - #3 {
+INFO  17:42:11,805 - #13 void
+INFO  17:42:11,806 - #46 main
+INFO  17:42:11,806 - #11 (
+INFO  17:42:11,806 - #12 )
+INFO  17:42:11,806 - #3 {
+INFO  17:42:11,806 - #46 y
+INFO  17:42:11,807 - #7 =
+INFO  17:42:11,807 - #28 -
+INFO  17:42:11,808 - #46 g
+INFO  17:42:11,808 - #6 ;
+INFO  17:42:11,810 - #4 }
+INFO  17:42:11,810 - #4 }
+INFO  17:42:11,812 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    ConDecList(
+      Type(
+       int
+      ) [Type]
+      ConDec(
+       pi
+        Constant_n(
+         3
+        ) [Constant_n]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator(
+               y
+                DesignatorSuffixList_e(
+                ) [DesignatorSuffixList_e]
+              ) [Designator]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor_u(
+                        Unary_m(
+                        ) [Unary_m]
+                        FactorSub_var(
+                          Designator(
+                           g
+                            DesignatorSuffixList_e(
+                            ) [DesignatorSuffixList_e]
+                          ) [Designator]
+                        ) [FactorSub_var]
+                      ) [Factor_u]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  17:42:11,812 - =====================================================================
+INFO  17:42:11,817 - =====================================================================
+INFO  17:42:11,817 - Parsiranje uspesno zavrseno!

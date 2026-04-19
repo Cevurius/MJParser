@@ -1,0 +1,85 @@
+INFO  14:36:09,965 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:36:10,032 - #2 program
+INFO  14:36:10,032 - #46 Cevu
+INFO  14:36:10,032 - #5 const
+INFO  14:36:10,034 - #46 int
+INFO  14:36:10,034 - #46 pi
+INFO  14:36:10,035 - #7 =
+INFO  14:36:10,035 - #43 3
+INFO  14:36:10,035 - #6 ;
+INFO  14:36:10,069 - #3 {
+INFO  14:36:10,098 - #13 void
+INFO  14:36:10,099 - #46 main
+INFO  14:36:10,099 - #11 (
+INFO  14:36:10,099 - #12 )
+INFO  14:36:10,099 - #3 {
+INFO  14:36:10,101 - #22 print
+INFO  14:36:10,101 - #11 (
+INFO  14:36:10,102 - #43 1
+INFO  14:36:10,104 - #12 )
+INFO  14:36:10,107 - #6 ;
+INFO  14:36:10,107 - #4 }
+INFO  14:36:10,108 - #4 }
+INFO  14:36:10,113 - Program(
+  ProgName(
+   Cevu
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    ConDecList(
+      Type(
+       int
+      ) [Type]
+      ConDec(
+       pi
+        Constant_n(
+         3
+        ) [Constant_n]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_n(
+                       1
+                      ) [FactorSub_n]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  14:36:10,122 - =====================================================================
+INFO  14:36:10,139 - =====================================================================
+INFO  14:36:10,144 - Parsiranje uspesno zavrseno!

@@ -1,0 +1,141 @@
+INFO  21:47:48,546 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  21:47:48,599 - #2 program
+INFO  21:47:48,600 - #46 test301
+INFO  21:47:48,600 - #46 set
+INFO  21:47:48,600 - #46 a
+INFO  21:47:48,602 - #6 ;
+INFO  21:47:48,603 - #3 {
+INFO  21:47:48,604 - #13 void
+INFO  21:47:48,604 - #46 main
+INFO  21:47:48,605 - #11 (
+INFO  21:47:48,605 - #12 )
+INFO  21:47:48,605 - #46 int
+INFO  21:47:48,606 - #46 a
+INFO  21:47:48,606 - #6 ;
+INFO  21:47:48,606 - #46 int
+INFO  21:47:48,606 - #46 b
+INFO  21:47:48,606 - #9 [
+INFO  21:47:48,606 - #10 ]
+INFO  21:47:48,607 - #6 ;
+INFO  21:47:48,607 - #3 {
+INFO  21:47:48,607 - #46 b
+INFO  21:47:48,607 - #9 [
+INFO  21:47:48,608 - #43 2
+INFO  21:47:48,618 - #10 ]
+INFO  21:47:48,618 - #7 =
+INFO  21:47:48,619 - #28 -
+INFO  21:47:48,619 - #45 2
+INFO  21:47:48,619 - #6 ;
+INFO  21:47:48,619 - #4 }
+INFO  21:47:48,620 - #4 }
+INFO  21:47:48,623 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       a
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             a
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_arr(
+           b
+          ) [VarDec_arr]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator_full(
+               b
+                DesignatorArray_rec(
+                  DesignatorArray_e(
+                  ) [DesignatorArray_e]
+                  Expr_addop(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_n(
+                             2
+                            ) [FactorSub_n]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [Expr_addop]
+                ) [DesignatorArray_rec]
+              ) [Designator_full]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_m(
+                        ) [Unary_m]
+                        FactorSub_c(
+                         2
+                        ) [FactorSub_c]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  21:47:48,623 - =====================================================================
+ERROR 21:47:48,633 - Negacija ne int vrednosti na liniji 11
+INFO  21:47:48,633 - =====================================================================
+ERROR 21:47:48,633 - Parsiranje NIJE uspesno zavrseno!

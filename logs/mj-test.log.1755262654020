@@ -1,0 +1,38 @@
+INFO  14:56:31,273 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:56:32,865 - #2 program
+INFO  14:56:32,865 - #46 test301
+INFO  14:56:32,865 - #3 {
+INFO  14:56:32,907 - #13 void
+INFO  14:56:32,927 - #46 main
+INFO  14:56:32,927 - #11 (
+INFO  14:56:32,927 - #12 )
+INFO  14:56:32,946 - #3 {
+INFO  14:56:32,987 - #4 }
+INFO  14:56:33,008 - #4 }
+INFO  14:56:33,048 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  14:56:33,065 - =====================================================================
+INFO  14:56:33,133 - =====================================================================
+INFO  14:56:33,158 - Generisanje koda uspesno zavrseno!

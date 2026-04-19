@@ -1,0 +1,76 @@
+INFO  17:41:31,028 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:41:31,080 - #2 program
+INFO  17:41:31,080 - #46 test301
+INFO  17:41:31,080 - #3 {
+INFO  17:41:31,082 - #13 void
+INFO  17:41:31,082 - #46 main
+INFO  17:41:31,082 - #11 (
+INFO  17:41:31,082 - #12 )
+INFO  17:41:31,082 - #3 {
+INFO  17:41:31,084 - #46 y
+INFO  17:41:31,084 - #7 =
+INFO  17:41:31,085 - #28 -
+INFO  17:41:31,085 - #46 g
+INFO  17:41:31,086 - #6 ;
+INFO  17:41:31,087 - #4 }
+INFO  17:41:31,087 - #4 }
+INFO  17:41:31,089 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator(
+               y
+                DesignatorSuffixList_e(
+                ) [DesignatorSuffixList_e]
+              ) [Designator]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor_u(
+                        Unary_m(
+                        ) [Unary_m]
+                        FactorSub_var(
+                          Designator(
+                           g
+                            DesignatorSuffixList_e(
+                            ) [DesignatorSuffixList_e]
+                          ) [Designator]
+                        ) [FactorSub_var]
+                      ) [Factor_u]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  17:41:31,090 - =====================================================================
+INFO  17:41:31,094 - =====================================================================

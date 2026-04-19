@@ -1,0 +1,87 @@
+INFO  13:10:28,547 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:10:28,614 - #2 program
+INFO  13:10:28,614 - #46 test301
+INFO  13:10:28,614 - #3 {
+INFO  13:10:28,615 - #13 void
+INFO  13:10:28,617 - #46 main
+INFO  13:10:28,618 - #11 (
+INFO  13:10:28,618 - #12 )
+INFO  13:10:28,619 - #3 {
+INFO  13:10:28,621 - #46 int
+INFO  13:10:28,622 - #46 x
+ERROR 13:10:28,624 - 
+Sintaksna greska na liniji 6
+INFO  13:10:28,624 - #6 ;
+INFO  13:10:28,624 - #46 x
+INFO  13:10:28,624 - #7 =
+INFO  13:10:28,625 - #28 -
+ERROR 13:10:28,631 - Oporavak od greske u DS. Linija: 1
+INFO  13:10:28,634 - #43 4
+INFO  13:10:28,638 - #6 ;
+INFO  13:10:28,639 - #4 }
+INFO  13:10:28,639 - #4 }
+INFO  13:10:28,657 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_r(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ss(
+            SingleStatement_d(
+              DesignatorStatement_error(
+              ) [DesignatorStatement_error]
+            ) [SingleStatement_d]
+          ) [Statement_ss]
+        ) [StatementList_r]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator_full(
+               x
+                DesignatorArray_e(
+                ) [DesignatorArray_e]
+              ) [Designator_full]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_m(
+                        ) [Unary_m]
+                        FactorSub_n(
+                         4
+                        ) [FactorSub_n]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  13:10:28,658 - =====================================================================
+INFO  13:10:28,667 - =====================================================================
+ERROR 13:10:28,667 - Parsiranje NIJE uspesno zavrseno!

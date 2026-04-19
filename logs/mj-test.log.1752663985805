@@ -1,0 +1,66 @@
+INFO  13:06:18,172 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:06:18,265 - #2 program
+INFO  13:06:18,265 - #46 test301
+INFO  13:06:18,266 - #3 {
+INFO  13:06:18,268 - #13 void
+INFO  13:06:18,268 - #46 main
+INFO  13:06:18,269 - #11 (
+INFO  13:06:18,269 - #12 )
+INFO  13:06:18,270 - #3 {
+INFO  13:06:18,271 - #22 print
+INFO  13:06:18,272 - #11 (
+INFO  13:06:18,272 - #28 -
+INFO  13:06:18,272 - #45 x
+INFO  13:06:18,273 - #12 )
+INFO  13:06:18,274 - #6 ;
+INFO  13:06:18,275 - #4 }
+INFO  13:06:18,275 - #4 }
+INFO  13:06:18,281 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr_addop(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_m(
+                      ) [Unary_m]
+                      FactorSub_c(
+                       x
+                      ) [FactorSub_c]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr_addop]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  13:06:18,281 - =====================================================================
+ERROR 13:06:18,289 - Negacija ne int vrednosti na liniji 6
+INFO  13:06:18,289 - =====================================================================
+ERROR 13:06:18,290 - Parsiranje NIJE uspesno zavrseno!

@@ -1,0 +1,73 @@
+INFO  13:46:32,028 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:46:32,055 - #2 program
+INFO  13:46:32,055 - #46 Cevu
+INFO  13:46:32,055 - #5 const
+INFO  13:46:32,056 - #46 int
+INFO  13:46:32,056 - #46 a
+INFO  13:46:32,056 - #7 =
+INFO  13:46:32,056 - #43 3
+INFO  13:46:32,056 - #6 ;
+INFO  13:46:32,058 - #46 char
+INFO  13:46:32,059 - #46 carr
+INFO  13:46:32,059 - #9 [
+INFO  13:46:32,059 - #10 ]
+INFO  13:46:32,059 - #6 ;
+INFO  13:46:32,059 - #3 {
+INFO  13:46:32,060 - #13 void
+INFO  13:46:32,061 - #46 main
+INFO  13:46:32,062 - #11 (
+INFO  13:46:32,062 - #12 )
+INFO  13:46:32,063 - #3 {
+INFO  13:46:32,064 - #4 }
+INFO  13:46:32,065 - #4 }
+INFO  13:46:32,068 - Program(
+ Cevu
+  ConVarDecList_var(
+    ConVarDecList_con(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDec(
+         a
+          Constant_n(
+           3
+          ) [Constant_n]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecList]
+    ) [ConVarDecList_con]
+    VarDecList(
+      Type(
+       char
+      ) [Type]
+      VarDec_arr(
+       carr
+      ) [VarDec_arr]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_m(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_m]
+) [Program]
+INFO  13:46:32,069 - =====================================================================
+INFO  13:46:32,069 - Parsiranje uspesno zavrseno!

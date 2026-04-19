@@ -1,0 +1,60 @@
+INFO  12:51:14,521 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:51:16,895 - #2 program
+INFO  12:51:16,895 - #46 test301
+INFO  12:51:16,895 - #5 const
+INFO  12:51:16,942 - #46 byte
+INFO  12:51:16,942 - #46 pi
+INFO  12:51:16,966 - #7 =
+INFO  12:51:16,966 - #43 3
+INFO  12:51:16,966 - #6 ;
+INFO  12:51:17,014 - #3 {
+INFO  12:51:17,044 - #13 void
+INFO  12:51:17,067 - #46 main
+INFO  12:51:17,089 - #11 (
+INFO  12:51:17,089 - #12 )
+INFO  12:51:17,114 - #3 {
+INFO  12:51:17,170 - #4 }
+INFO  12:51:17,194 - #4 }
+INFO  12:51:17,256 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    ConDecList(
+      Type(
+       byte
+      ) [Type]
+      ConDec(
+       pi
+        Constant_n(
+         3
+        ) [Constant_n]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  12:51:17,256 - =====================================================================
+ERROR 12:51:17,317 - Nepostojeci tip: byte na liniji 3
+INFO  12:51:17,317 - =====================================================================
+ERROR 12:51:17,318 - Parsiranje NIJE uspesno zavrseno!

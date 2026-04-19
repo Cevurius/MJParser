@@ -1,0 +1,178 @@
+INFO  13:52:47,126 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:52:47,172 - #2 program
+INFO  13:52:47,172 - #46 test301
+INFO  13:52:47,172 - #5 const
+INFO  13:52:47,173 - #46 int
+INFO  13:52:47,173 - #46 pi
+INFO  13:52:47,173 - #7 =
+INFO  13:52:47,173 - #43 3
+INFO  13:52:47,173 - #6 ;
+INFO  13:52:47,173 - #5 const
+INFO  13:52:47,175 - #46 char
+INFO  13:52:47,175 - #46 g
+INFO  13:52:47,175 - #7 =
+INFO  13:52:47,175 - #45 a
+INFO  13:52:47,175 - #6 ;
+INFO  13:52:47,175 - #5 const
+INFO  13:52:47,175 - #46 bool
+INFO  13:52:47,175 - #46 x
+INFO  13:52:47,175 - #7 =
+INFO  13:52:47,175 - #44 1
+INFO  13:52:47,175 - #6 ;
+INFO  13:52:47,175 - #46 char
+INFO  13:52:47,176 - #46 Z
+INFO  13:52:47,177 - #8 ,
+INFO  13:52:47,177 - #46 y
+INFO  13:52:47,177 - #8 ,
+INFO  13:52:47,177 - #46 p
+INFO  13:52:47,177 - #9 [
+INFO  13:52:47,177 - #10 ]
+INFO  13:52:47,177 - #6 ;
+INFO  13:52:47,177 - #46 int
+INFO  13:52:47,178 - #46 eol
+INFO  13:52:47,178 - #6 ;
+INFO  13:52:47,178 - #3 {
+INFO  13:52:47,178 - #13 void
+INFO  13:52:47,178 - #46 main
+INFO  13:52:47,179 - #11 (
+INFO  13:52:47,179 - #12 )
+INFO  13:52:47,179 - #46 char
+INFO  13:52:47,179 - #46 y
+INFO  13:52:47,180 - #6 ;
+INFO  13:52:47,180 - #46 int
+INFO  13:52:47,180 - #46 x
+INFO  13:52:47,180 - #6 ;
+INFO  13:52:47,180 - #3 {
+INFO  13:52:47,180 - #4 }
+INFO  13:52:47,180 - #4 }
+INFO  13:52:47,183 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_var(
+      ConVarDecList_con(
+        ConVarDecList_con(
+          ConVarDecList_con(
+            ConVarDecList_e(
+            ) [ConVarDecList_e]
+            ConDecList(
+              Type(
+               int
+              ) [Type]
+              ConDec(
+               pi
+                Constant_n(
+                 3
+                ) [Constant_n]
+              ) [ConDec]
+              ConDecMore_e(
+              ) [ConDecMore_e]
+            ) [ConDecList]
+          ) [ConVarDecList_con]
+          ConDecList(
+            Type(
+             char
+            ) [Type]
+            ConDec(
+             g
+              Constant_c(
+               a
+              ) [Constant_c]
+            ) [ConDec]
+            ConDecMore_e(
+            ) [ConDecMore_e]
+          ) [ConDecList]
+        ) [ConVarDecList_con]
+        ConDecList(
+          Type(
+           bool
+          ) [Type]
+          ConDec(
+           x
+            Constant_b(
+             1
+            ) [Constant_b]
+          ) [ConDec]
+          ConDecMore_e(
+          ) [ConDecMore_e]
+        ) [ConDecList]
+      ) [ConVarDecList_con]
+      VarDecList(
+        Type(
+         char
+        ) [Type]
+        VarDec_v(
+         Z
+        ) [VarDec_v]
+        VarDecMore_c(
+          VarDec_v(
+           y
+          ) [VarDec_v]
+          VarDecMore_c(
+            VarDec_arr(
+             p
+            ) [VarDec_arr]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecMore_c]
+        ) [VarDecMore_c]
+      ) [VarDecList]
+    ) [ConVarDecList_var]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDec_v(
+       eol
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             char
+            ) [Type]
+            VarDec_v(
+             y
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_v(
+           x
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  13:52:47,183 - =====================================================================
+ERROR 13:52:47,189 - Dvostruka definicija konstante: eol na liniji 8
+INFO  13:52:47,189 - =====================================================================
+ERROR 13:52:47,190 - Parsiranje NIJE uspesno zavrseno!

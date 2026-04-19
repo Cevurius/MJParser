@@ -1,0 +1,160 @@
+INFO  19:07:23,761 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  19:07:23,791 - #2 program
+INFO  19:07:23,791 - #46 test301
+INFO  19:07:23,792 - #46 set
+INFO  19:07:23,792 - #46 s1
+INFO  19:07:23,793 - #8 ,
+INFO  19:07:23,793 - #46 s2
+INFO  19:07:23,793 - #8 ,
+INFO  19:07:23,793 - #46 s3
+INFO  19:07:23,793 - #6 ;
+INFO  19:07:23,793 - #3 {
+INFO  19:07:23,794 - #13 void
+INFO  19:07:23,794 - #46 main
+INFO  19:07:23,794 - #11 (
+INFO  19:07:23,794 - #12 )
+INFO  19:07:23,794 - #46 int
+INFO  19:07:23,795 - #46 bodovi
+INFO  19:07:23,795 - #8 ,
+INFO  19:07:23,795 - #46 x
+INFO  19:07:23,795 - #6 ;
+INFO  19:07:23,795 - #46 int
+INFO  19:07:23,795 - #46 temp
+INFO  19:07:23,795 - #9 [
+INFO  19:07:23,805 - #10 ]
+INFO  19:07:23,805 - #6 ;
+INFO  19:07:23,805 - #3 {
+INFO  19:07:23,805 - #46 s1
+INFO  19:07:23,806 - #7 =
+INFO  19:07:23,806 - #23 new
+INFO  19:07:23,807 - #46 int
+INFO  19:07:23,807 - #9 [
+INFO  19:07:23,807 - #43 10
+INFO  19:07:23,807 - #10 ]
+INFO  19:07:23,808 - #6 ;
+INFO  19:07:23,808 - #4 }
+INFO  19:07:23,808 - #4 }
+INFO  19:07:23,811 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       s1
+      ) [VarDec_v]
+      VarDecMore_c(
+        VarDec_v(
+         s2
+        ) [VarDec_v]
+        VarDecMore_c(
+          VarDec_v(
+           s3
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecMore_c]
+      ) [VarDecMore_c]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             bodovi
+            ) [VarDec_v]
+            VarDecMore_c(
+              VarDec_v(
+               x
+              ) [VarDec_v]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecMore_c]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_arr(
+           temp
+          ) [VarDec_arr]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator_var(
+               s1
+              ) [Designator_var]
+              Assignop(
+              ) [Assignop]
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_new_array(
+                          Type(
+                           int
+                          ) [Type]
+                          Expr(
+                            AddopTermList_term(
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FactorSub_n(
+                                     10
+                                    ) [FactorSub_n]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddopTermList_term]
+                          ) [Expr]
+                        ) [FactorSub_new_array]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  19:07:23,811 - =====================================================================
+ERROR 19:07:23,817 - Zabranjena dodela između 'set' i 'int[]' na liniji 11
+INFO  19:07:23,817 - =====================================================================
+ERROR 19:07:23,818 - Parsiranje NIJE uspesno zavrseno!

@@ -1,0 +1,97 @@
+INFO  14:20:48,267 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:20:48,308 - #2 program
+INFO  14:20:48,308 - #46 Cevu
+INFO  14:20:48,309 - #3 {
+INFO  14:20:48,310 - #13 void
+INFO  14:20:48,310 - #46 main
+INFO  14:20:48,310 - #11 (
+INFO  14:20:48,311 - #46 int
+INFO  14:20:48,311 - #46 x
+INFO  14:20:48,311 - #12 )
+INFO  14:20:48,312 - #46 int
+INFO  14:20:48,313 - #46 a
+INFO  14:20:48,313 - #8 ,
+INFO  14:20:48,313 - #46 b
+INFO  14:20:48,313 - #6 ;
+INFO  14:20:48,313 - #3 {
+INFO  14:20:48,314 - #22 print
+INFO  14:20:48,314 - #11 (
+INFO  14:20:48,314 - #43 1
+INFO  14:20:48,315 - #12 )
+INFO  14:20:48,315 - #6 ;
+INFO  14:20:48,317 - #4 }
+INFO  14:20:48,317 - #4 }
+INFO  14:20:48,328 - Program(
+  ProgName(
+   Cevu
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParsList_r(
+          FormPars_p(
+            Type(
+             int
+            ) [Type]
+           x
+          ) [FormPars_p]
+          FormParsMore_e(
+          ) [FormParsMore_e]
+        ) [FormParsList_r]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_e(
+        ) [VarDecListRec_e]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_v(
+           a
+          ) [VarDec_v]
+          VarDecMore_c(
+            VarDec_v(
+             b
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecMore_c]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_n(
+                       1
+                      ) [FactorSub_n]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  14:20:48,329 - =====================================================================
+ERROR 14:20:48,334 - Main metoda ne postoji ili nije adekvatna! na liniji 1
+INFO  14:20:48,334 - =====================================================================
+ERROR 14:20:48,334 - Parsiranje NIJE uspesno zavrseno!

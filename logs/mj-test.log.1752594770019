@@ -1,0 +1,108 @@
+INFO  17:52:34,627 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:52:34,671 - #2 program
+INFO  17:52:34,671 - #46 test301
+INFO  17:52:34,671 - #5 const
+INFO  17:52:34,671 - #46 int
+INFO  17:52:34,673 - #46 pi
+INFO  17:52:34,673 - #7 =
+INFO  17:52:34,673 - #43 3
+INFO  17:52:34,673 - #6 ;
+INFO  17:52:34,674 - #3 {
+INFO  17:52:34,674 - #13 void
+INFO  17:52:34,675 - #46 main
+INFO  17:52:34,675 - #11 (
+INFO  17:52:34,675 - #12 )
+INFO  17:52:34,675 - #3 {
+INFO  17:52:34,676 - #46 int
+INFO  17:52:34,676 - #46 x
+ERROR 17:52:34,676 - 
+Sintaksna greska na liniji 8
+INFO  17:52:34,676 - #6 ;
+INFO  17:52:34,676 - #46 x
+INFO  17:52:34,676 - #7 =
+INFO  17:52:34,677 - #28 -
+ERROR 17:52:34,680 - Oporavak od greske u DS. Linija: 1
+INFO  17:52:34,681 - #43 3
+INFO  17:52:34,682 - #6 ;
+INFO  17:52:34,682 - #4 }
+INFO  17:52:34,682 - #4 }
+INFO  17:52:34,687 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    ConDecList(
+      Type(
+       int
+      ) [Type]
+      ConDec(
+       pi
+        Constant_n(
+         3
+        ) [Constant_n]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_r(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ss(
+            SingleStatement_d(
+              DesignatorStatement_error(
+              ) [DesignatorStatement_error]
+            ) [SingleStatement_d]
+          ) [Statement_ss]
+        ) [StatementList_r]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator(
+               x
+                DesignatorSuffixList_e(
+                ) [DesignatorSuffixList_e]
+              ) [Designator]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor_u(
+                        Unary_m(
+                        ) [Unary_m]
+                        FactorSub_n(
+                         3
+                        ) [FactorSub_n]
+                      ) [Factor_u]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  17:52:34,687 - =====================================================================
+INFO  17:52:34,691 - =====================================================================
+ERROR 17:52:34,692 - Parsiranje NIJE uspesno zavrseno!

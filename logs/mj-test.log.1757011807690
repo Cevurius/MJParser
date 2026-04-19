@@ -1,0 +1,326 @@
+INFO  20:47:12,009 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  20:47:14,021 - #2 program
+INFO  20:47:14,021 - #47 testSkupoviNizovi
+INFO  20:47:14,021 - #5 const
+INFO  20:47:14,041 - #47 int
+INFO  20:47:14,041 - #47 nula
+INFO  20:47:14,041 - #7 =
+INFO  20:47:14,041 - #44 0
+INFO  20:47:14,042 - #6 ;
+INFO  20:47:14,084 - #5 const
+INFO  20:47:14,107 - #47 int
+INFO  20:47:14,108 - #47 jedan
+INFO  20:47:14,108 - #7 =
+INFO  20:47:14,108 - #44 1
+INFO  20:47:14,108 - #6 ;
+INFO  20:47:14,108 - #47 int
+INFO  20:47:14,108 - #47 niz1
+INFO  20:47:14,108 - #9 [
+INFO  20:47:14,108 - #10 ]
+INFO  20:47:14,108 - #8 ,
+INFO  20:47:14,108 - #47 niz2
+INFO  20:47:14,108 - #9 [
+INFO  20:47:14,110 - #10 ]
+INFO  20:47:14,110 - #8 ,
+INFO  20:47:14,110 - #47 niz3
+INFO  20:47:14,110 - #9 [
+INFO  20:47:14,110 - #10 ]
+INFO  20:47:14,110 - #6 ;
+INFO  20:47:14,129 - #43 set
+INFO  20:47:14,154 - #47 s1
+INFO  20:47:14,173 - #8 ,
+INFO  20:47:14,173 - #47 s2
+INFO  20:47:14,174 - #8 ,
+INFO  20:47:14,174 - #47 s3
+INFO  20:47:14,174 - #8 ,
+INFO  20:47:14,174 - #47 s4
+INFO  20:47:14,174 - #6 ;
+INFO  20:47:14,174 - #3 {
+INFO  20:47:14,174 - #13 void
+INFO  20:47:14,192 - #47 main
+INFO  20:47:14,192 - #11 (
+INFO  20:47:14,192 - #12 )
+INFO  20:47:14,194 - #47 int
+INFO  20:47:14,215 - #47 tmp
+INFO  20:47:14,215 - #6 ;
+INFO  20:47:14,215 - #3 {
+INFO  20:47:14,215 - #47 tmp
+INFO  20:47:14,234 - #7 =
+INFO  20:47:14,234 - #44 0
+INFO  20:47:14,296 - #6 ;
+INFO  20:47:14,367 - #18 do
+INFO  20:47:14,367 - #3 {
+INFO  20:47:14,409 - #47 tmp
+INFO  20:47:14,409 - #7 =
+INFO  20:47:14,409 - #47 tmp
+INFO  20:47:14,409 - #26 +
+INFO  20:47:14,410 - #44 3
+INFO  20:47:14,426 - #6 ;
+INFO  20:47:14,426 - #4 }
+INFO  20:47:14,426 - #19 while
+INFO  20:47:14,435 - #11 (
+INFO  20:47:14,451 - #44 1
+INFO  20:47:14,451 - #34 >
+INFO  20:47:14,451 - #44 0
+INFO  20:47:14,468 - #8 ,
+INFO  20:47:14,485 - #47 tmp
+INFO  20:47:14,485 - #27 ++
+INFO  20:47:14,485 - #12 )
+INFO  20:47:14,485 - #6 ;
+INFO  20:47:14,485 - #4 }
+INFO  20:47:14,485 - #4 }
+INFO  20:47:14,543 - Program(
+  ProgName(
+   testSkupoviNizovi
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_var(
+      ConVarDecList_con(
+        ConVarDecList_con(
+          ConVarDecList_e(
+          ) [ConVarDecList_e]
+          ConDecList(
+            Type_(
+             int
+            ) [Type_]
+            ConDec(
+             nula
+              Constant_n(
+               0
+              ) [Constant_n]
+            ) [ConDec]
+            ConDecMore_e(
+            ) [ConDecMore_e]
+          ) [ConDecList]
+        ) [ConVarDecList_con]
+        ConDecList(
+          Type_(
+           int
+          ) [Type_]
+          ConDec(
+           jedan
+            Constant_n(
+             1
+            ) [Constant_n]
+          ) [ConDec]
+          ConDecMore_e(
+          ) [ConDecMore_e]
+        ) [ConDecList]
+      ) [ConVarDecList_con]
+      VarDecList(
+        Type_(
+         int
+        ) [Type_]
+        VarDec_arr(
+         niz1
+        ) [VarDec_arr]
+        VarDecMore_c(
+          VarDec_arr(
+           niz2
+          ) [VarDec_arr]
+          VarDecMore_c(
+            VarDec_arr(
+             niz3
+            ) [VarDec_arr]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecMore_c]
+        ) [VarDecMore_c]
+      ) [VarDecList]
+    ) [ConVarDecList_var]
+    VarDecList(
+      Type_set(
+      ) [Type_set]
+      VarDec_v(
+       s1
+      ) [VarDec_v]
+      VarDecMore_c(
+        VarDec_v(
+         s2
+        ) [VarDec_v]
+        VarDecMore_c(
+          VarDec_v(
+           s3
+          ) [VarDec_v]
+          VarDecMore_c(
+            VarDec_v(
+             s4
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecMore_c]
+        ) [VarDecMore_c]
+      ) [VarDecMore_c]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_e(
+        ) [VarDecListRec_e]
+        VarDecList(
+          Type_(
+           int
+          ) [Type_]
+          VarDec_v(
+           tmp
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_r(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ss(
+            SingleStatement_d(
+              DesignatorStatement_assign(
+                Designator_var(
+                 tmp
+                ) [Designator_var]
+                Assignop(
+                ) [Assignop]
+                Expr(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_n(
+                           0
+                          ) [FactorSub_n]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [Expr]
+              ) [DesignatorStatement_assign]
+            ) [SingleStatement_d]
+          ) [Statement_ss]
+        ) [StatementList_r]
+        Statement_ss(
+          SingleStatement_do(
+            DoTerm(
+            ) [DoTerm]
+            Statement_s(
+              Statements(
+                StatementList_r(
+                  StatementList_e(
+                  ) [StatementList_e]
+                  Statement_ss(
+                    SingleStatement_d(
+                      DesignatorStatement_assign(
+                        Designator_var(
+                         tmp
+                        ) [Designator_var]
+                        Assignop(
+                        ) [Assignop]
+                        Expr(
+                          AddopTermList_add(
+                            AddopTermList_term(
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FactorSub_var(
+                                      Designator_var(
+                                       tmp
+                                      ) [Designator_var]
+                                    ) [FactorSub_var]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddopTermList_term]
+                            Addop_plus(
+                            ) [Addop_plus]
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  FactorSub_n(
+                                   3
+                                  ) [FactorSub_n]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddopTermList_add]
+                        ) [Expr]
+                      ) [DesignatorStatement_assign]
+                    ) [SingleStatement_d]
+                  ) [Statement_ss]
+                ) [StatementList_r]
+              ) [Statements]
+            ) [Statement_s]
+            While_(
+            ) [While_]
+            ConditionStatement_designator(
+              Condition(
+                CondTermList_ct(
+                  CondTerm(
+                    CondFactList_cf(
+                      CondFact_relop(
+                        Expr(
+                          AddopTermList_term(
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  FactorSub_n(
+                                   1
+                                  ) [FactorSub_n]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [Expr]
+                        Relop_gt(
+                        ) [Relop_gt]
+                        Expr(
+                          AddopTermList_term(
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  FactorSub_n(
+                                   0
+                                  ) [FactorSub_n]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [Expr]
+                      ) [CondFact_relop]
+                    ) [CondFactList_cf]
+                  ) [CondTerm]
+                ) [CondTermList_ct]
+              ) [Condition]
+              DesignatorStatement_inc(
+                Designator_var(
+                 tmp
+                ) [Designator_var]
+              ) [DesignatorStatement_inc]
+            ) [ConditionStatement_designator]
+          ) [SingleStatement_do]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  20:47:14,544 - =====================================================================
+INFO  20:47:14,662 - =====================================================================
+INFO  20:47:14,742 - Generisanje koda uspesno zavrseno!

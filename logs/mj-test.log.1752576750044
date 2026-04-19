@@ -1,0 +1,60 @@
+INFO  12:51:55,778 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:51:55,821 - #2 program
+INFO  12:51:55,821 - #46 test301
+INFO  12:51:55,821 - #5 const
+INFO  12:51:55,822 - #46 test301
+INFO  12:51:55,822 - #46 pi
+INFO  12:51:55,822 - #7 =
+INFO  12:51:55,822 - #43 3
+INFO  12:51:55,822 - #6 ;
+INFO  12:51:55,822 - #3 {
+INFO  12:51:55,824 - #13 void
+INFO  12:51:55,824 - #46 main
+INFO  12:51:55,824 - #11 (
+INFO  12:51:55,825 - #12 )
+INFO  12:51:55,825 - #3 {
+INFO  12:51:55,826 - #4 }
+INFO  12:51:55,826 - #4 }
+INFO  12:51:55,828 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    ConDecList(
+      Type(
+       test301
+      ) [Type]
+      ConDec(
+       pi
+        Constant_n(
+         3
+        ) [Constant_n]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  12:51:55,829 - =====================================================================
+ERROR 12:51:55,832 - Neadekvatni tip: test301 na liniji 3
+INFO  12:51:55,832 - =====================================================================
+ERROR 12:51:55,832 - Parsiranje NIJE uspesno zavrseno!

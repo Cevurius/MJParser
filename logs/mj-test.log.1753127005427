@@ -1,0 +1,53 @@
+INFO  21:43:16,731 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  21:43:16,761 - #2 program
+INFO  21:43:16,761 - #46 test301
+INFO  21:43:16,761 - #46 set
+INFO  21:43:16,763 - #46 a
+INFO  21:43:16,763 - #6 ;
+INFO  21:43:16,763 - #3 {
+INFO  21:43:16,764 - #13 void
+INFO  21:43:16,765 - #46 main
+INFO  21:43:16,765 - #11 (
+INFO  21:43:16,766 - #12 )
+INFO  21:43:16,766 - #3 {
+INFO  21:43:16,767 - #4 }
+INFO  21:43:16,768 - #4 }
+INFO  21:43:16,769 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       a
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  21:43:16,779 - =====================================================================
+INFO  21:43:16,821 - =====================================================================
+INFO  21:43:16,821 - Parsiranje uspesno zavrseno!

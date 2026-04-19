@@ -1,0 +1,109 @@
+INFO  18:10:56,014 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  18:10:56,102 - #2 program
+INFO  18:10:56,102 - #46 Cevu
+INFO  18:10:56,102 - #5 const
+INFO  18:10:56,104 - #46 int
+INFO  18:10:56,104 - #46 pi
+INFO  18:10:56,105 - #7 =
+INFO  18:10:56,106 - #43 3
+INFO  18:10:56,106 - #6 ;
+INFO  18:10:56,108 - #46 int
+INFO  18:10:56,110 - #46 x
+INFO  18:10:56,111 - #8 ,
+INFO  18:10:56,111 - #46 y
+INFO  18:10:56,112 - #9 [
+INFO  18:10:56,112 - #10 ]
+INFO  18:10:56,112 - #6 ;
+INFO  18:10:56,114 - #3 {
+INFO  18:10:56,116 - #13 void
+INFO  18:10:56,116 - #46 main
+INFO  18:10:56,117 - #11 (
+INFO  18:10:56,117 - #12 )
+INFO  18:10:56,117 - #3 {
+INFO  18:10:56,119 - #22 print
+INFO  18:10:56,131 - #11 (
+INFO  18:10:56,131 - #43 1
+INFO  18:10:56,133 - #12 )
+INFO  18:10:56,136 - #6 ;
+INFO  18:10:56,136 - #4 }
+INFO  18:10:56,136 - #4 }
+INFO  18:10:56,143 - Program(
+  ProgName(
+   Cevu
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_con(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDec(
+         pi
+          Constant_n(
+           3
+          ) [Constant_n]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecList]
+    ) [ConVarDecList_con]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDec_v(
+       x
+      ) [VarDec_v]
+      VarDecMore_c(
+        VarDec_arr(
+         y
+        ) [VarDec_arr]
+        VarDecMore_e(
+        ) [VarDecMore_e]
+      ) [VarDecMore_c]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_n(
+                       1
+                      ) [FactorSub_n]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  18:10:56,144 - =====================================================================
+INFO  18:10:56,157 - =====================================================================
+INFO  18:10:56,164 - Generisanje koda uspesno zavrseno!

@@ -1,0 +1,80 @@
+INFO  17:21:40,758 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:21:40,788 - #2 program
+INFO  17:21:40,788 - #46 test301
+INFO  17:21:40,788 - #3 {
+INFO  17:21:40,790 - #13 void
+INFO  17:21:40,791 - #46 main
+INFO  17:21:40,791 - #11 (
+INFO  17:21:40,791 - #12 )
+INFO  17:21:40,792 - #3 {
+INFO  17:21:40,792 - #46 a
+INFO  17:21:40,792 - #7 =
+INFO  17:21:40,794 - #46 b
+INFO  17:21:40,794 - #6 ;
+INFO  17:21:40,795 - #20 return
+INFO  17:21:40,795 - #6 ;
+INFO  17:21:40,795 - #4 }
+INFO  17:21:40,795 - #4 }
+INFO  17:21:40,799 - Program(
+ test301
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_r(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ss(
+            SingleStatement_d(
+              DesignatorStatement_assign(
+                Designator(
+                 a
+                  DesignatorSuffixList_e(
+                  ) [DesignatorSuffixList_e]
+                ) [Designator]
+                Assignop(
+                ) [Assignop]
+                Expr_addop(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor_notu(
+                          FactorSub_var(
+                            Designator(
+                             b
+                              DesignatorSuffixList_e(
+                              ) [DesignatorSuffixList_e]
+                            ) [Designator]
+                          ) [FactorSub_var]
+                        ) [Factor_notu]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [Expr_addop]
+              ) [DesignatorStatement_assign]
+            ) [SingleStatement_d]
+          ) [Statement_ss]
+        ) [StatementList_r]
+        Statement_ss(
+          SingleStatement_return1(
+          ) [SingleStatement_return1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  17:21:40,799 - =====================================================================
+INFO  17:21:40,803 - =====================================================================
+INFO  17:21:40,803 - Parsiranje uspesno zavrseno!

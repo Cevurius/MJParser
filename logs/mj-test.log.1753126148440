@@ -1,0 +1,207 @@
+INFO  21:28:16,575 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  21:28:16,614 - #2 program
+INFO  21:28:16,614 - #46 test301
+INFO  21:28:16,615 - #5 const
+INFO  21:28:16,616 - #46 int
+INFO  21:28:16,616 - #46 nula
+INFO  21:28:16,616 - #7 =
+INFO  21:28:16,616 - #43 0
+INFO  21:28:16,616 - #8 ,
+INFO  21:28:16,617 - #46 jedan
+INFO  21:28:16,617 - #7 =
+INFO  21:28:16,617 - #43 1
+INFO  21:28:16,618 - #6 ;
+INFO  21:28:16,618 - #5 const
+INFO  21:28:16,619 - #46 int
+INFO  21:28:16,619 - #46 pet
+INFO  21:28:16,619 - #7 =
+INFO  21:28:16,619 - #43 5
+INFO  21:28:16,619 - #6 ;
+INFO  21:28:16,619 - #46 int
+INFO  21:28:16,619 - #46 niz
+INFO  21:28:16,619 - #9 [
+INFO  21:28:16,619 - #10 ]
+INFO  21:28:16,621 - #6 ;
+INFO  21:28:16,621 - #46 char
+INFO  21:28:16,622 - #46 nizch
+INFO  21:28:16,622 - #9 [
+INFO  21:28:16,622 - #10 ]
+INFO  21:28:16,622 - #6 ;
+INFO  21:28:16,622 - #46 int
+INFO  21:28:16,623 - #46 a
+INFO  21:28:16,623 - #6 ;
+INFO  21:28:16,623 - #46 set
+INFO  21:28:16,623 - #46 s1
+INFO  21:28:16,623 - #8 ,
+INFO  21:28:16,623 - #46 s2
+INFO  21:28:16,623 - #8 ,
+INFO  21:28:16,623 - #46 s3
+INFO  21:28:16,623 - #6 ;
+INFO  21:28:16,624 - #3 {
+INFO  21:28:16,624 - #13 void
+INFO  21:28:16,624 - #46 main
+INFO  21:28:16,624 - #11 (
+INFO  21:28:16,625 - #12 )
+INFO  21:28:16,626 - #46 int
+INFO  21:28:16,626 - #46 bodovi
+INFO  21:28:16,626 - #8 ,
+INFO  21:28:16,627 - #46 x
+INFO  21:28:16,627 - #6 ;
+INFO  21:28:16,627 - #46 int
+INFO  21:28:16,627 - #46 temp
+INFO  21:28:16,627 - #6 ;
+INFO  21:28:16,627 - #3 {
+INFO  21:28:16,627 - #4 }
+INFO  21:28:16,627 - #4 }
+INFO  21:28:16,630 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_var(
+      ConVarDecList_var(
+        ConVarDecList_var(
+          ConVarDecList_con(
+            ConVarDecList_con(
+              ConVarDecList_e(
+              ) [ConVarDecList_e]
+              ConDecList(
+                Type(
+                 int
+                ) [Type]
+                ConDec(
+                 nula
+                  Constant_n(
+                   0
+                  ) [Constant_n]
+                ) [ConDec]
+                ConDecMore_c(
+                  ConDec(
+                   jedan
+                    Constant_n(
+                     1
+                    ) [Constant_n]
+                  ) [ConDec]
+                  ConDecMore_e(
+                  ) [ConDecMore_e]
+                ) [ConDecMore_c]
+              ) [ConDecList]
+            ) [ConVarDecList_con]
+            ConDecList(
+              Type(
+               int
+              ) [Type]
+              ConDec(
+               pet
+                Constant_n(
+                 5
+                ) [Constant_n]
+              ) [ConDec]
+              ConDecMore_e(
+              ) [ConDecMore_e]
+            ) [ConDecList]
+          ) [ConVarDecList_con]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_arr(
+             niz
+            ) [VarDec_arr]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [ConVarDecList_var]
+        VarDecList(
+          Type(
+           char
+          ) [Type]
+          VarDec_arr(
+           nizch
+          ) [VarDec_arr]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [ConVarDecList_var]
+      VarDecList(
+        Type(
+         int
+        ) [Type]
+        VarDec_v(
+         a
+        ) [VarDec_v]
+        VarDecMore_e(
+        ) [VarDecMore_e]
+      ) [VarDecList]
+    ) [ConVarDecList_var]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       s1
+      ) [VarDec_v]
+      VarDecMore_c(
+        VarDec_v(
+         s2
+        ) [VarDec_v]
+        VarDecMore_c(
+          VarDec_v(
+           s3
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecMore_c]
+      ) [VarDecMore_c]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             bodovi
+            ) [VarDec_v]
+            VarDecMore_c(
+              VarDec_v(
+               x
+              ) [VarDec_v]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecMore_c]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_v(
+           temp
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  21:28:16,630 - =====================================================================
+INFO  21:28:16,635 - =====================================================================
+INFO  21:28:16,635 - Parsiranje uspesno zavrseno!

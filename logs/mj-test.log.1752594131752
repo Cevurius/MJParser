@@ -1,0 +1,119 @@
+INFO  17:42:00,951 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:42:00,986 - #2 program
+INFO  17:42:00,986 - #46 test301
+INFO  17:42:00,986 - #5 const
+INFO  17:42:00,987 - #46 int
+INFO  17:42:00,987 - #46 pi
+INFO  17:42:00,988 - #7 =
+INFO  17:42:00,988 - #43 3
+INFO  17:42:00,988 - #6 ;
+INFO  17:42:00,988 - #5 const
+INFO  17:42:00,989 - #46 char
+INFO  17:42:00,989 - #46 g
+INFO  17:42:00,989 - #7 =
+INFO  17:42:00,989 - #45 a
+INFO  17:42:00,989 - #6 ;
+INFO  17:42:00,989 - #3 {
+INFO  17:42:00,989 - #13 void
+INFO  17:42:00,990 - #46 main
+INFO  17:42:00,990 - #11 (
+INFO  17:42:00,990 - #12 )
+INFO  17:42:00,990 - #3 {
+INFO  17:42:00,991 - #46 y
+INFO  17:42:00,991 - #7 =
+INFO  17:42:01,001 - #28 -
+INFO  17:42:01,002 - #46 g
+INFO  17:42:01,002 - #6 ;
+INFO  17:42:01,003 - #4 }
+INFO  17:42:01,003 - #4 }
+INFO  17:42:01,006 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_con(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDec(
+         pi
+          Constant_n(
+           3
+          ) [Constant_n]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecList]
+    ) [ConVarDecList_con]
+    ConDecList(
+      Type(
+       char
+      ) [Type]
+      ConDec(
+       g
+        Constant_c(
+         a
+        ) [Constant_c]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator(
+               y
+                DesignatorSuffixList_e(
+                ) [DesignatorSuffixList_e]
+              ) [Designator]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor_u(
+                        Unary_m(
+                        ) [Unary_m]
+                        FactorSub_var(
+                          Designator(
+                           g
+                            DesignatorSuffixList_e(
+                            ) [DesignatorSuffixList_e]
+                          ) [Designator]
+                        ) [FactorSub_var]
+                      ) [Factor_u]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  17:42:01,006 - =====================================================================
+INFO  17:42:01,011 - =====================================================================
+INFO  17:42:01,012 - Parsiranje uspesno zavrseno!

@@ -1,0 +1,256 @@
+INFO  11:09:48,555 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  11:09:48,613 - #2 program
+INFO  11:09:48,613 - #46 Cevu
+INFO  11:09:48,613 - #5 const
+INFO  11:09:48,615 - #46 int
+INFO  11:09:48,615 - #46 pi
+INFO  11:09:48,615 - #7 =
+INFO  11:09:48,615 - #43 3
+INFO  11:09:48,615 - #6 ;
+INFO  11:09:48,618 - #3 {
+INFO  11:09:48,619 - #13 void
+INFO  11:09:48,620 - #46 main
+INFO  11:09:48,620 - #11 (
+INFO  11:09:48,620 - #12 )
+INFO  11:09:48,620 - #46 int
+INFO  11:09:48,622 - #46 a
+INFO  11:09:48,622 - #8 ,
+INFO  11:09:48,622 - #46 x
+INFO  11:09:48,622 - #8 ,
+INFO  11:09:48,622 - #46 y
+INFO  11:09:48,622 - #8 ,
+INFO  11:09:48,622 - #46 z
+INFO  11:09:48,622 - #8 ,
+INFO  11:09:48,635 - #46 b
+INFO  11:09:48,635 - #9 [
+INFO  11:09:48,635 - #10 ]
+INFO  11:09:48,635 - #6 ;
+INFO  11:09:48,636 - #46 char
+INFO  11:09:48,636 - #46 bcc
+INFO  11:09:48,636 - #9 [
+INFO  11:09:48,637 - #10 ]
+INFO  11:09:48,637 - #6 ;
+INFO  11:09:48,637 - #3 {
+INFO  11:09:48,637 - #46 b
+INFO  11:09:48,637 - #7 =
+INFO  11:09:48,637 - #23 new
+INFO  11:09:48,660 - #46 int
+INFO  11:09:48,660 - #9 [
+INFO  11:09:48,662 - #43 2
+INFO  11:09:48,662 - #10 ]
+INFO  11:09:48,663 - #6 ;
+INFO  11:09:48,664 - #46 b
+INFO  11:09:48,665 - #9 [
+INFO  11:09:48,681 - #43 0
+INFO  11:09:48,682 - #10 ]
+INFO  11:09:48,682 - #27 ++
+INFO  11:09:48,682 - #6 ;
+INFO  11:09:48,682 - #22 print
+INFO  11:09:48,682 - #11 (
+INFO  11:09:48,682 - #46 b
+INFO  11:09:48,682 - #9 [
+INFO  11:09:48,682 - #43 0
+INFO  11:09:48,682 - #10 ]
+INFO  11:09:48,682 - #12 )
+INFO  11:09:48,682 - #6 ;
+INFO  11:09:48,682 - #4 }
+INFO  11:09:48,682 - #4 }
+INFO  11:09:48,688 - Program(
+  ProgName(
+   Cevu
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    ConDecList(
+      Type(
+       int
+      ) [Type]
+      ConDec(
+       pi
+        Constant_n(
+         3
+        ) [Constant_n]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             a
+            ) [VarDec_v]
+            VarDecMore_c(
+              VarDec_v(
+               x
+              ) [VarDec_v]
+              VarDecMore_c(
+                VarDec_v(
+                 y
+                ) [VarDec_v]
+                VarDecMore_c(
+                  VarDec_v(
+                   z
+                  ) [VarDec_v]
+                  VarDecMore_c(
+                    VarDec_arr(
+                     b
+                    ) [VarDec_arr]
+                    VarDecMore_e(
+                    ) [VarDecMore_e]
+                  ) [VarDecMore_c]
+                ) [VarDecMore_c]
+              ) [VarDecMore_c]
+            ) [VarDecMore_c]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           char
+          ) [Type]
+          VarDec_arr(
+           bcc
+          ) [VarDec_arr]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_r(
+          StatementList_r(
+            StatementList_e(
+            ) [StatementList_e]
+            Statement_ss(
+              SingleStatement_d(
+                DesignatorStatement_assign(
+                  Designator_var(
+                   b
+                  ) [Designator_var]
+                  Assignop(
+                  ) [Assignop]
+                  Expr(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_new_array(
+                              Type(
+                               int
+                              ) [Type]
+                              Expr(
+                                AddopTermList_term(
+                                  Term(
+                                    MulopFactorList_factor(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        FactorSub_n(
+                                         2
+                                        ) [FactorSub_n]
+                                      ) [Factor]
+                                    ) [MulopFactorList_factor]
+                                  ) [Term]
+                                ) [AddopTermList_term]
+                              ) [Expr]
+                            ) [FactorSub_new_array]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [Expr]
+                ) [DesignatorStatement_assign]
+              ) [SingleStatement_d]
+            ) [Statement_ss]
+          ) [StatementList_r]
+          Statement_ss(
+            SingleStatement_d(
+              DesignatorStatement_inc(
+                Designator_elem(
+                  DesignatorArrayName(
+                   b
+                  ) [DesignatorArrayName]
+                  Expr(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_n(
+                             0
+                            ) [FactorSub_n]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [Expr]
+                ) [Designator_elem]
+              ) [DesignatorStatement_inc]
+            ) [SingleStatement_d]
+          ) [Statement_ss]
+        ) [StatementList_r]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_var(
+                        Designator_elem(
+                          DesignatorArrayName(
+                           b
+                          ) [DesignatorArrayName]
+                          Expr(
+                            AddopTermList_term(
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FactorSub_n(
+                                     0
+                                    ) [FactorSub_n]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddopTermList_term]
+                          ) [Expr]
+                        ) [Designator_elem]
+                      ) [FactorSub_var]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  11:09:48,688 - =====================================================================
+INFO  11:09:48,696 - =====================================================================
+INFO  11:09:48,700 - Generisanje koda uspesno zavrseno!

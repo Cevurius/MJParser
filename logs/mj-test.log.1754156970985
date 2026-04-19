@@ -1,0 +1,144 @@
+INFO  19:47:40,300 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  19:47:40,341 - #2 program
+INFO  19:47:40,341 - #46 Cevu
+INFO  19:47:40,341 - #5 const
+INFO  19:47:40,344 - #46 int
+INFO  19:47:40,344 - #46 pi
+INFO  19:47:40,344 - #7 =
+INFO  19:47:40,345 - #43 3
+INFO  19:47:40,345 - #6 ;
+INFO  19:47:40,346 - #3 {
+INFO  19:47:40,346 - #13 void
+INFO  19:47:40,347 - #46 main
+INFO  19:47:40,347 - #11 (
+INFO  19:47:40,347 - #12 )
+INFO  19:47:40,347 - #46 int
+INFO  19:47:40,348 - #46 a
+INFO  19:47:40,348 - #8 ,
+INFO  19:47:40,348 - #46 b
+INFO  19:47:40,348 - #9 [
+INFO  19:47:40,348 - #10 ]
+INFO  19:47:40,348 - #6 ;
+INFO  19:47:40,349 - #3 {
+INFO  19:47:40,349 - #46 a
+INFO  19:47:40,365 - #7 =
+INFO  19:47:40,365 - #28 -
+INFO  19:47:40,366 - #43 5
+INFO  19:47:40,366 - #6 ;
+INFO  19:47:40,368 - #22 print
+INFO  19:47:40,368 - #11 (
+INFO  19:47:40,368 - #46 a
+INFO  19:47:40,368 - #12 )
+INFO  19:47:40,368 - #6 ;
+INFO  19:47:40,368 - #4 }
+INFO  19:47:40,368 - #4 }
+INFO  19:47:40,371 - Program(
+  ProgName(
+   Cevu
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    ConDecList(
+      Type(
+       int
+      ) [Type]
+      ConDec(
+       pi
+        Constant_n(
+         3
+        ) [Constant_n]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_e(
+        ) [VarDecListRec_e]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_v(
+           a
+          ) [VarDec_v]
+          VarDecMore_c(
+            VarDec_arr(
+             b
+            ) [VarDec_arr]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecMore_c]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_r(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ss(
+            SingleStatement_d(
+              DesignatorStatement_assign(
+                Designator_var(
+                 a
+                ) [Designator_var]
+                Assignop(
+                ) [Assignop]
+                Expr(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_m(
+                          ) [Unary_m]
+                          FactorSub_n(
+                           5
+                          ) [FactorSub_n]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [Expr]
+              ) [DesignatorStatement_assign]
+            ) [SingleStatement_d]
+          ) [Statement_ss]
+        ) [StatementList_r]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_var(
+                        Designator_var(
+                         a
+                        ) [Designator_var]
+                      ) [FactorSub_var]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  19:47:40,372 - =====================================================================
+INFO  19:47:40,378 - =====================================================================
+INFO  19:47:40,411 - Generisanje koda uspesno zavrseno!

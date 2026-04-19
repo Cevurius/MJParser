@@ -1,0 +1,59 @@
+INFO  12:57:48,162 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:57:48,187 - #2 program
+INFO  12:57:48,187 - #46 test301
+INFO  12:57:48,187 - #5 const
+INFO  12:57:48,188 - #46 int
+INFO  12:57:48,188 - #46 pi
+INFO  12:57:48,189 - #7 =
+INFO  12:57:48,189 - #43 3
+INFO  12:57:48,189 - #6 ;
+INFO  12:57:48,189 - #3 {
+INFO  12:57:48,191 - #13 void
+INFO  12:57:48,191 - #46 main
+INFO  12:57:48,191 - #11 (
+INFO  12:57:48,191 - #12 )
+INFO  12:57:48,192 - #3 {
+INFO  12:57:48,192 - #4 }
+INFO  12:57:48,192 - #4 }
+INFO  12:57:48,195 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    ConDecList(
+      Type(
+       int
+      ) [Type]
+      ConDec(
+       pi
+        Constant_n(
+         3
+        ) [Constant_n]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  12:57:48,195 - =====================================================================
+INFO  12:57:48,230 - =====================================================================
+INFO  12:57:48,230 - Parsiranje uspesno zavrseno!

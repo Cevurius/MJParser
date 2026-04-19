@@ -1,0 +1,208 @@
+INFO  21:11:01,337 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  21:11:01,374 - #2 program
+INFO  21:11:01,374 - #47 test302
+INFO  21:11:01,374 - #47 int
+INFO  21:11:01,375 - #47 a1
+INFO  21:11:01,375 - #9 [
+INFO  21:11:01,376 - #10 ]
+INFO  21:11:01,376 - #6 ;
+INFO  21:11:01,376 - #3 {
+INFO  21:11:01,377 - #13 void
+INFO  21:11:01,378 - #47 main
+INFO  21:11:01,378 - #11 (
+INFO  21:11:01,378 - #12 )
+INFO  21:11:01,380 - #3 {
+INFO  21:11:01,381 - #47 a1
+INFO  21:11:01,381 - #7 =
+INFO  21:11:01,381 - #23 new
+INFO  21:11:01,382 - #47 int
+INFO  21:11:01,382 - #9 [
+INFO  21:11:01,382 - #44 3
+INFO  21:11:01,382 - #10 ]
+INFO  21:11:01,384 - #6 ;
+INFO  21:11:01,384 - #47 a1
+INFO  21:11:01,385 - #9 [
+INFO  21:11:01,385 - #44 0
+INFO  21:11:01,385 - #10 ]
+INFO  21:11:01,385 - #7 =
+INFO  21:11:01,386 - #44 45
+INFO  21:11:01,386 - #6 ;
+INFO  21:11:01,386 - #22 print
+INFO  21:11:01,386 - #11 (
+INFO  21:11:01,386 - #47 a1
+INFO  21:11:01,386 - #9 [
+INFO  21:11:01,386 - #44 0
+INFO  21:11:01,386 - #10 ]
+INFO  21:11:01,386 - #12 )
+INFO  21:11:01,386 - #6 ;
+INFO  21:11:01,386 - #4 }
+INFO  21:11:01,386 - #4 }
+INFO  21:11:01,389 - Program(
+  ProgName(
+   test302
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    VarDecList(
+      Type_(
+       int
+      ) [Type_]
+      VarDec_arr(
+       a1
+      ) [VarDec_arr]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_r(
+          StatementList_r(
+            StatementList_e(
+            ) [StatementList_e]
+            Statement_ss(
+              SingleStatement_d(
+                DesignatorStatement_assign(
+                  Designator_var(
+                   a1
+                  ) [Designator_var]
+                  Assignop(
+                  ) [Assignop]
+                  Expr(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_new_array(
+                              Type_(
+                               int
+                              ) [Type_]
+                              Expr(
+                                AddopTermList_term(
+                                  Term(
+                                    MulopFactorList_factor(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        FactorSub_n(
+                                         3
+                                        ) [FactorSub_n]
+                                      ) [Factor]
+                                    ) [MulopFactorList_factor]
+                                  ) [Term]
+                                ) [AddopTermList_term]
+                              ) [Expr]
+                            ) [FactorSub_new_array]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [Expr]
+                ) [DesignatorStatement_assign]
+              ) [SingleStatement_d]
+            ) [Statement_ss]
+          ) [StatementList_r]
+          Statement_ss(
+            SingleStatement_d(
+              DesignatorStatement_assign(
+                Designator_elem(
+                  DesignatorArrayName(
+                   a1
+                  ) [DesignatorArrayName]
+                  Expr(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_n(
+                             0
+                            ) [FactorSub_n]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [Expr]
+                ) [Designator_elem]
+                Assignop(
+                ) [Assignop]
+                Expr(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_n(
+                           45
+                          ) [FactorSub_n]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [Expr]
+              ) [DesignatorStatement_assign]
+            ) [SingleStatement_d]
+          ) [Statement_ss]
+        ) [StatementList_r]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_var(
+                        Designator_elem(
+                          DesignatorArrayName(
+                           a1
+                          ) [DesignatorArrayName]
+                          Expr(
+                            AddopTermList_term(
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FactorSub_n(
+                                     0
+                                    ) [FactorSub_n]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddopTermList_term]
+                          ) [Expr]
+                        ) [Designator_elem]
+                      ) [FactorSub_var]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  21:11:01,390 - =====================================================================
+INFO  21:11:01,398 - =====================================================================
+INFO  21:11:01,433 - Generisanje koda uspesno zavrseno!

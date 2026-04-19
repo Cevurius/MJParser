@@ -1,0 +1,59 @@
+INFO  12:42:46,209 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:42:47,747 - #2 program
+INFO  12:42:47,748 - #46 test301
+INFO  12:42:47,748 - #3 {
+INFO  12:42:47,772 - #13 void
+INFO  12:42:47,784 - #46 main
+INFO  12:42:47,784 - #11 (
+INFO  12:42:47,785 - #12 )
+INFO  12:42:47,796 - #3 {
+INFO  12:42:47,818 - #46 x
+INFO  12:42:47,828 - #7 =
+INFO  12:42:47,828 - #46 x
+INFO  12:42:47,861 - #9 [
+INFO  12:42:47,861 - #43 2
+INFO  12:42:47,861 - #10 ]
+INFO  12:42:47,884 - #9 [
+ERROR 12:42:47,885 - 
+Sintaksna greska na liniji 6
+INFO  12:42:47,885 - #43 3
+INFO  12:42:47,885 - #10 ]
+INFO  12:42:47,885 - #6 ;
+INFO  12:42:47,886 - #4 }
+INFO  12:42:47,886 - #4 }
+ERROR 12:42:47,891 - Oporavak od greske u DS. Linija: 1
+INFO  12:42:47,925 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_error(
+            ) [DesignatorStatement_error]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  12:42:47,926 - =====================================================================
+INFO  12:42:47,960 - =====================================================================
+ERROR 12:42:47,961 - Parsiranje NIJE uspesno zavrseno!

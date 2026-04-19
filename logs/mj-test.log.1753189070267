@@ -1,0 +1,164 @@
+INFO  14:57:32,210 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:57:32,255 - #2 program
+INFO  14:57:32,255 - #46 test301
+INFO  14:57:32,255 - #46 int
+INFO  14:57:32,255 - #46 q
+INFO  14:57:32,256 - #6 ;
+INFO  14:57:32,257 - #46 set
+INFO  14:57:32,257 - #46 a
+INFO  14:57:32,258 - #6 ;
+INFO  14:57:32,258 - #3 {
+INFO  14:57:32,258 - #13 void
+INFO  14:57:32,258 - #46 main
+INFO  14:57:32,258 - #11 (
+INFO  14:57:32,258 - #12 )
+INFO  14:57:32,259 - #46 int
+INFO  14:57:32,259 - #46 q
+INFO  14:57:32,259 - #6 ;
+INFO  14:57:32,259 - #46 int
+INFO  14:57:32,259 - #46 b
+INFO  14:57:32,260 - #9 [
+INFO  14:57:32,260 - #10 ]
+INFO  14:57:32,260 - #6 ;
+INFO  14:57:32,260 - #3 {
+INFO  14:57:32,260 - #46 a
+INFO  14:57:32,261 - #7 =
+INFO  14:57:32,261 - #43 3
+INFO  14:57:32,261 - #26 +
+INFO  14:57:32,262 - #46 q
+INFO  14:57:32,262 - #29 *
+INFO  14:57:32,262 - #43 2
+INFO  14:57:32,262 - #6 ;
+INFO  14:57:32,263 - #4 }
+INFO  14:57:32,263 - #4 }
+INFO  14:57:32,267 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_var(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      VarDecList(
+        Type(
+         int
+        ) [Type]
+        VarDec_v(
+         q
+        ) [VarDec_v]
+        VarDecMore_e(
+        ) [VarDecMore_e]
+      ) [VarDecList]
+    ) [ConVarDecList_var]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       a
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             q
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_arr(
+           b
+          ) [VarDec_arr]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator_var(
+               a
+              ) [Designator_var]
+              Assignop(
+              ) [Assignop]
+              Expr(
+                AddopTermList_add(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_n(
+                           3
+                          ) [FactorSub_n]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                  Addop_plus(
+                  ) [Addop_plus]
+                  Term(
+                    MulopFactorList_mul(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_var(
+                            Designator_var(
+                             q
+                            ) [Designator_var]
+                          ) [FactorSub_var]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                      Mulop_mul(
+                      ) [Mulop_mul]
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_n(
+                         2
+                        ) [FactorSub_n]
+                      ) [Factor]
+                    ) [MulopFactorList_mul]
+                  ) [Term]
+                ) [AddopTermList_add]
+              ) [Expr]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  14:57:32,267 - =====================================================================
+INFO  14:57:32,274 - =====================================================================
+INFO  14:57:32,275 - Parsiranje uspesno zavrseno!

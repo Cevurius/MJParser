@@ -1,0 +1,35 @@
+INFO  15:09:21,047 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  15:09:21,085 - #2 program
+INFO  15:09:21,085 - #46 Test
+INFO  15:09:21,085 - #3 {
+INFO  15:09:21,086 - #13 void
+INFO  15:09:21,087 - #46 main
+INFO  15:09:21,087 - #11 (
+INFO  15:09:21,087 - #12 )
+INFO  15:09:21,087 - #3 {
+INFO  15:09:21,088 - #4 }
+INFO  15:09:21,088 - #4 }
+INFO  15:09:21,090 - Program(
+ Test
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_m(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_m]
+) [Program]
+INFO  15:09:21,099 - =====================================================================
+INFO  15:09:21,099 - Parsiranje uspesno zavrseno!

@@ -1,0 +1,109 @@
+INFO  14:04:11,688 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:04:11,726 - #2 program
+INFO  14:04:11,726 - #46 Cevu
+INFO  14:04:11,726 - #5 const
+INFO  14:04:11,726 - #46 int
+INFO  14:04:11,726 - #46 a
+INFO  14:04:11,727 - #7 =
+INFO  14:04:11,727 - #43 3
+INFO  14:04:11,727 - #6 ;
+INFO  14:04:11,728 - #46 char
+INFO  14:04:11,729 - #46 carr
+INFO  14:04:11,729 - #9 [
+INFO  14:04:11,729 - #10 ]
+INFO  14:04:11,729 - #6 ;
+INFO  14:04:11,730 - #3 {
+INFO  14:04:11,730 - #13 void
+INFO  14:04:11,731 - #46 main
+INFO  14:04:11,731 - #11 (
+INFO  14:04:11,731 - #12 )
+INFO  14:04:11,732 - #3 {
+INFO  14:04:11,732 - #46 a
+INFO  14:04:11,733 - #7 =
+INFO  14:04:11,734 - #46 b
+INFO  14:04:11,734 - #6 ;
+INFO  14:04:11,736 - #4 }
+INFO  14:04:11,736 - #4 }
+INFO  14:04:11,739 - Program(
+ Cevu
+  ConVarDecList_var(
+    ConVarDecList_con(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDec(
+         a
+          Constant_n(
+           3
+          ) [Constant_n]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecList]
+    ) [ConVarDecList_con]
+    VarDecList(
+      Type(
+       char
+      ) [Type]
+      VarDec_arr(
+       carr
+      ) [VarDec_arr]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_m(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator(
+               a
+                DesignatorSuffixList_e(
+                ) [DesignatorSuffixList_e]
+              ) [Designator]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor_notu(
+                        FactorSub_var(
+                          Designator(
+                           b
+                            DesignatorSuffixList_e(
+                            ) [DesignatorSuffixList_e]
+                          ) [Designator]
+                        ) [FactorSub_var]
+                      ) [Factor_notu]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_m]
+) [Program]
+INFO  14:04:11,739 - =====================================================================
+INFO  14:04:11,739 - Parsiranje uspesno zavrseno!

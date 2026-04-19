@@ -1,0 +1,142 @@
+INFO  14:20:30,219 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:20:30,269 - #2 program
+INFO  14:20:30,269 - #46 Cevu
+INFO  14:20:30,269 - #5 const
+INFO  14:20:30,270 - #46 int
+INFO  14:20:30,270 - #46 pi
+INFO  14:20:30,270 - #7 =
+INFO  14:20:30,270 - #43 3
+INFO  14:20:30,270 - #6 ;
+INFO  14:20:30,271 - #46 int
+INFO  14:20:30,272 - #46 x
+INFO  14:20:30,272 - #8 ,
+INFO  14:20:30,272 - #46 y
+INFO  14:20:30,272 - #9 [
+INFO  14:20:30,272 - #10 ]
+INFO  14:20:30,272 - #6 ;
+INFO  14:20:30,272 - #3 {
+INFO  14:20:30,273 - #13 void
+INFO  14:20:30,273 - #46 main
+INFO  14:20:30,273 - #11 (
+INFO  14:20:30,273 - #46 int
+INFO  14:20:30,273 - #46 x
+INFO  14:20:30,274 - #12 )
+INFO  14:20:30,309 - #46 int
+INFO  14:20:30,310 - #46 a
+INFO  14:20:30,310 - #8 ,
+INFO  14:20:30,310 - #46 b
+INFO  14:20:30,310 - #6 ;
+INFO  14:20:30,310 - #3 {
+INFO  14:20:30,311 - #22 print
+INFO  14:20:30,311 - #11 (
+INFO  14:20:30,311 - #43 1
+INFO  14:20:30,312 - #12 )
+INFO  14:20:30,313 - #6 ;
+INFO  14:20:30,313 - #4 }
+INFO  14:20:30,314 - #4 }
+INFO  14:20:30,317 - Program(
+  ProgName(
+   Cevu
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_con(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDec(
+         pi
+          Constant_n(
+           3
+          ) [Constant_n]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecList]
+    ) [ConVarDecList_con]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDec_v(
+       x
+      ) [VarDec_v]
+      VarDecMore_c(
+        VarDec_arr(
+         y
+        ) [VarDec_arr]
+        VarDecMore_e(
+        ) [VarDecMore_e]
+      ) [VarDecMore_c]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParsList_r(
+          FormPars_p(
+            Type(
+             int
+            ) [Type]
+           x
+          ) [FormPars_p]
+          FormParsMore_e(
+          ) [FormParsMore_e]
+        ) [FormParsList_r]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_e(
+        ) [VarDecListRec_e]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_v(
+           a
+          ) [VarDec_v]
+          VarDecMore_c(
+            VarDec_v(
+             b
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecMore_c]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_n(
+                       1
+                      ) [FactorSub_n]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  14:20:30,317 - =====================================================================
+ERROR 14:20:30,323 - Main metoda ne postoji ili nije adekvatna! na liniji 1
+INFO  14:20:30,323 - =====================================================================
+ERROR 14:20:30,324 - Parsiranje NIJE uspesno zavrseno!

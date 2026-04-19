@@ -1,0 +1,80 @@
+INFO  13:11:42,732 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:11:42,780 - #2 program
+INFO  13:11:42,780 - #46 test301
+INFO  13:11:42,781 - #5 const
+INFO  13:11:42,781 - #46 int
+INFO  13:11:42,781 - #46 pi
+INFO  13:11:42,782 - #7 =
+INFO  13:11:42,782 - #43 3
+INFO  13:11:42,782 - #6 ;
+INFO  13:11:42,783 - #5 const
+INFO  13:11:42,783 - #46 char
+INFO  13:11:42,783 - #46 g
+INFO  13:11:42,783 - #7 =
+INFO  13:11:42,783 - #45 a
+INFO  13:11:42,783 - #6 ;
+INFO  13:11:42,784 - #3 {
+INFO  13:11:42,784 - #13 void
+INFO  13:11:42,784 - #46 main
+INFO  13:11:42,784 - #11 (
+INFO  13:11:42,784 - #12 )
+INFO  13:11:42,784 - #3 {
+INFO  13:11:42,786 - #4 }
+INFO  13:11:42,787 - #4 }
+INFO  13:11:42,789 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_con(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDec(
+         pi
+          Constant_n(
+           3
+          ) [Constant_n]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecList]
+    ) [ConVarDecList_con]
+    ConDecList(
+      Type(
+       char
+      ) [Type]
+      ConDec(
+       g
+        Constant_c(
+         a
+        ) [Constant_c]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  13:11:42,789 - =====================================================================
+INFO  13:11:42,793 - =====================================================================
+INFO  13:11:42,793 - Parsiranje uspesno zavrseno!

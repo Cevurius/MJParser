@@ -1,0 +1,198 @@
+INFO  18:48:47,551 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  18:48:47,577 - #2 program
+INFO  18:48:47,577 - #46 Cevu
+INFO  18:48:47,578 - #3 {
+INFO  18:48:47,578 - #13 void
+INFO  18:48:47,578 - #46 main
+INFO  18:48:47,579 - #11 (
+INFO  18:48:47,579 - #12 )
+INFO  18:48:47,579 - #46 int
+INFO  18:48:47,580 - #46 a
+INFO  18:48:47,580 - #8 ,
+INFO  18:48:47,580 - #46 b
+INFO  18:48:47,580 - #6 ;
+INFO  18:48:47,582 - #3 {
+INFO  18:48:47,582 - #22 print
+INFO  18:48:47,583 - #11 (
+INFO  18:48:47,583 - #45 a
+INFO  18:48:47,584 - #12 )
+INFO  18:48:47,585 - #6 ;
+INFO  18:48:47,585 - #22 print
+INFO  18:48:47,586 - #11 (
+INFO  18:48:47,586 - #43 3
+INFO  18:48:47,586 - #26 +
+INFO  18:48:47,602 - #43 1
+INFO  18:48:47,603 - #12 )
+INFO  18:48:47,603 - #6 ;
+INFO  18:48:47,603 - #22 print
+INFO  18:48:47,603 - #11 (
+INFO  18:48:47,609 - #46 n
+INFO  18:48:47,609 - #12 )
+INFO  18:48:47,609 - #6 ;
+INFO  18:48:47,609 - #22 print
+INFO  18:48:47,609 - #11 (
+INFO  18:48:47,610 - #43 4
+INFO  18:48:47,610 - #29 *
+INFO  18:48:47,610 - #43 4
+INFO  18:48:47,611 - #12 )
+INFO  18:48:47,611 - #6 ;
+INFO  18:48:47,611 - #4 }
+INFO  18:48:47,611 - #4 }
+INFO  18:48:47,615 - Program(
+  ProgName(
+   Cevu
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_e(
+        ) [VarDecListRec_e]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_v(
+           a
+          ) [VarDec_v]
+          VarDecMore_c(
+            VarDec_v(
+             b
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecMore_c]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_r(
+          StatementList_r(
+            StatementList_r(
+              StatementList_e(
+              ) [StatementList_e]
+              Statement_ss(
+                SingleStatement_print1(
+                  Expr(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_c(
+                             a
+                            ) [FactorSub_c]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                  ) [Expr]
+                ) [SingleStatement_print1]
+              ) [Statement_ss]
+            ) [StatementList_r]
+            Statement_ss(
+              SingleStatement_print1(
+                Expr(
+                  AddopTermList_add(
+                    AddopTermList_term(
+                      Term(
+                        MulopFactorList_factor(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_n(
+                             3
+                            ) [FactorSub_n]
+                          ) [Factor]
+                        ) [MulopFactorList_factor]
+                      ) [Term]
+                    ) [AddopTermList_term]
+                    Addop_plus(
+                    ) [Addop_plus]
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_n(
+                           1
+                          ) [FactorSub_n]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_add]
+                ) [Expr]
+              ) [SingleStatement_print1]
+            ) [Statement_ss]
+          ) [StatementList_r]
+          Statement_ss(
+            SingleStatement_print1(
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_var(
+                          Designator_var(
+                           n
+                          ) [Designator_var]
+                        ) [FactorSub_var]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [SingleStatement_print1]
+          ) [Statement_ss]
+        ) [StatementList_r]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_mul(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_n(
+                         4
+                        ) [FactorSub_n]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                    Mulop_mul(
+                    ) [Mulop_mul]
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_n(
+                       4
+                      ) [FactorSub_n]
+                    ) [Factor]
+                  ) [MulopFactorList_mul]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  18:48:47,615 - =====================================================================
+ERROR 18:48:47,623 - Pristup nedefinisanoj promenljivi n na liniji 9
+ERROR 18:48:47,624 - Print operacija ne int/char/bool/set izraza na liniji 7
+INFO  18:48:47,624 - =====================================================================
+ERROR 18:48:47,624 - Parsiranje NIJE uspesno zavrseno!

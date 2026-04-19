@@ -1,0 +1,65 @@
+INFO  13:32:58,848 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:33:00,666 - #2 program
+INFO  13:33:00,666 - #46 test301
+INFO  13:33:00,666 - #3 {
+INFO  13:33:00,695 - #13 void
+INFO  13:33:00,719 - #46 main
+INFO  13:33:00,744 - #11 (
+INFO  13:33:00,744 - #12 )
+INFO  13:33:00,759 - #46 int
+INFO  13:33:00,807 - #46 bodovi
+INFO  13:33:00,829 - #6 ;
+INFO  13:33:00,849 - #3 {
+INFO  13:33:00,877 - #46 bodovi
+INFO  13:33:00,902 - #7 =
+INFO  13:33:00,950 - #29 *
+ERROR 13:33:00,950 - 
+Sintaksna greska na liniji 10
+INFO  13:33:00,950 - #6 ;
+INFO  13:33:00,950 - #4 }
+INFO  13:33:00,950 - #4 }
+ERROR 13:33:00,957 - Oporavak od greske u DS. Linija: 2
+INFO  13:33:01,017 - Program(
+ test301
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_m(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_e(
+        ) [VarDecListRec_e]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_v(
+           bodovi
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_error(
+            ) [DesignatorStatement_error]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_m]
+) [Program]
+INFO  13:33:01,018 - =====================================================================
+ERROR 13:33:01,018 - Parsiranje NIJE uspesno zavrseno!

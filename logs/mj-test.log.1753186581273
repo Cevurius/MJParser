@@ -1,0 +1,118 @@
+INFO  14:16:11,352 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:16:11,399 - #2 program
+INFO  14:16:11,399 - #46 test301
+INFO  14:16:11,399 - #46 int
+INFO  14:16:11,401 - #46 q
+INFO  14:16:11,402 - #6 ;
+INFO  14:16:11,402 - #46 set
+INFO  14:16:11,403 - #46 a
+INFO  14:16:11,403 - #6 ;
+INFO  14:16:11,403 - #3 {
+INFO  14:16:11,404 - #13 void
+INFO  14:16:11,404 - #46 main
+INFO  14:16:11,404 - #11 (
+INFO  14:16:11,404 - #12 )
+INFO  14:16:11,405 - #46 int
+INFO  14:16:11,405 - #46 q
+INFO  14:16:11,406 - #6 ;
+INFO  14:16:11,406 - #46 int
+INFO  14:16:11,406 - #46 b
+INFO  14:16:11,406 - #9 [
+INFO  14:16:11,406 - #10 ]
+INFO  14:16:11,406 - #6 ;
+INFO  14:16:11,406 - #3 {
+INFO  14:16:11,416 - #22 print
+INFO  14:16:11,416 - #11 (
+INFO  14:16:11,417 - #46 b
+INFO  14:16:11,417 - #9 [
+INFO  14:16:11,417 - #10 ]
+ERROR 14:16:11,417 - 
+Sintaksna greska na liniji 11
+INFO  14:16:11,418 - #12 )
+INFO  14:16:11,418 - #6 ;
+INFO  14:16:11,418 - #4 }
+INFO  14:16:11,418 - #4 }
+ERROR 14:16:11,420 - Oporavak od greske u DS. Linija: 1
+INFO  14:16:11,424 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_var(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      VarDecList(
+        Type(
+         int
+        ) [Type]
+        VarDec_v(
+         q
+        ) [VarDec_v]
+        VarDecMore_e(
+        ) [VarDecMore_e]
+      ) [VarDecList]
+    ) [ConVarDecList_var]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       a
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             q
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_arr(
+           b
+          ) [VarDec_arr]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_error(
+            ) [DesignatorStatement_error]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  14:16:11,424 - =====================================================================
+INFO  14:16:11,430 - =====================================================================
+ERROR 14:16:11,430 - Parsiranje NIJE uspesno zavrseno!

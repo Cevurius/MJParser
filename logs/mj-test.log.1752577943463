@@ -1,0 +1,93 @@
+INFO  13:12:04,578 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:12:04,632 - #2 program
+INFO  13:12:04,633 - #46 test301
+INFO  13:12:04,633 - #5 const
+INFO  13:12:04,633 - #46 int
+INFO  13:12:04,634 - #46 pi
+INFO  13:12:04,634 - #7 =
+INFO  13:12:04,634 - #43 3
+INFO  13:12:04,634 - #8 ,
+INFO  13:12:04,635 - #46 x
+INFO  13:12:04,635 - #7 =
+INFO  13:12:04,635 - #44 1
+INFO  13:12:04,635 - #6 ;
+INFO  13:12:04,635 - #5 const
+INFO  13:12:04,636 - #46 char
+INFO  13:12:04,636 - #46 g
+INFO  13:12:04,636 - #7 =
+INFO  13:12:04,636 - #45 a
+INFO  13:12:04,636 - #6 ;
+INFO  13:12:04,636 - #3 {
+INFO  13:12:04,636 - #13 void
+INFO  13:12:04,636 - #46 main
+INFO  13:12:04,637 - #11 (
+INFO  13:12:04,637 - #12 )
+INFO  13:12:04,637 - #3 {
+INFO  13:12:04,639 - #4 }
+INFO  13:12:04,639 - #4 }
+INFO  13:12:04,640 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_con(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      ConDecList(
+        Type(
+         int
+        ) [Type]
+        ConDec(
+         pi
+          Constant_n(
+           3
+          ) [Constant_n]
+        ) [ConDec]
+        ConDecMore_c(
+          ConDec(
+           x
+            Constant_b(
+             1
+            ) [Constant_b]
+          ) [ConDec]
+          ConDecMore_e(
+          ) [ConDecMore_e]
+        ) [ConDecMore_c]
+      ) [ConDecList]
+    ) [ConVarDecList_con]
+    ConDecList(
+      Type(
+       char
+      ) [Type]
+      ConDec(
+       g
+        Constant_c(
+         a
+        ) [Constant_c]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  13:12:04,640 - =====================================================================
+ERROR 13:12:04,645 - Neadekvatna dodela konstante: x na liniji 3
+INFO  13:12:04,645 - =====================================================================
+ERROR 13:12:04,645 - Parsiranje NIJE uspesno zavrseno!

@@ -1,0 +1,126 @@
+INFO  14:13:46,308 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:13:46,346 - #2 program
+INFO  14:13:46,347 - #46 test301
+INFO  14:13:46,347 - #46 int
+INFO  14:13:46,348 - #46 q
+INFO  14:13:46,349 - #6 ;
+INFO  14:13:46,350 - #46 set
+INFO  14:13:46,351 - #46 a
+INFO  14:13:46,351 - #6 ;
+INFO  14:13:46,351 - #3 {
+INFO  14:13:46,351 - #13 void
+INFO  14:13:46,352 - #46 main
+INFO  14:13:46,352 - #11 (
+INFO  14:13:46,352 - #12 )
+INFO  14:13:46,353 - #46 int
+INFO  14:13:46,353 - #46 q
+INFO  14:13:46,353 - #6 ;
+INFO  14:13:46,353 - #46 int
+INFO  14:13:46,354 - #46 b
+INFO  14:13:46,354 - #9 [
+INFO  14:13:46,354 - #10 ]
+INFO  14:13:46,354 - #6 ;
+INFO  14:13:46,354 - #3 {
+INFO  14:13:46,363 - #22 print
+INFO  14:13:46,363 - #11 (
+INFO  14:13:46,364 - #43 4
+INFO  14:13:46,364 - #12 )
+INFO  14:13:46,366 - #6 ;
+INFO  14:13:46,366 - #4 }
+INFO  14:13:46,366 - #4 }
+INFO  14:13:46,368 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_var(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      VarDecList(
+        Type(
+         int
+        ) [Type]
+        VarDec_v(
+         q
+        ) [VarDec_v]
+        VarDecMore_e(
+        ) [VarDecMore_e]
+      ) [VarDecList]
+    ) [ConVarDecList_var]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       a
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             q
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_arr(
+           b
+          ) [VarDec_arr]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_n(
+                       4
+                      ) [FactorSub_n]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  14:13:46,368 - =====================================================================
+INFO  14:13:46,373 - =====================================================================
+INFO  14:13:46,374 - Parsiranje uspesno zavrseno!

@@ -1,0 +1,113 @@
+INFO  12:08:43,340 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:08:43,379 - #2 program
+INFO  12:08:43,379 - #46 test301
+INFO  12:08:43,379 - #46 set
+INFO  12:08:43,380 - #46 a
+INFO  12:08:43,381 - #6 ;
+INFO  12:08:43,381 - #3 {
+INFO  12:08:43,382 - #13 void
+INFO  12:08:43,382 - #46 main
+INFO  12:08:43,382 - #11 (
+INFO  12:08:43,382 - #12 )
+INFO  12:08:43,384 - #46 int
+INFO  12:08:43,384 - #46 a
+INFO  12:08:43,384 - #6 ;
+INFO  12:08:43,384 - #46 int
+INFO  12:08:43,384 - #46 b
+INFO  12:08:43,384 - #9 [
+INFO  12:08:43,384 - #10 ]
+INFO  12:08:43,384 - #6 ;
+INFO  12:08:43,384 - #3 {
+INFO  12:08:43,385 - #22 print
+INFO  12:08:43,385 - #11 (
+INFO  12:08:43,385 - #28 -
+INFO  12:08:43,386 - #45 3
+INFO  12:08:43,387 - #12 )
+INFO  12:08:43,388 - #6 ;
+INFO  12:08:43,388 - #4 }
+INFO  12:08:43,388 - #4 }
+INFO  12:08:43,391 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       a
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             a
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_arr(
+           b
+          ) [VarDec_arr]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr_addop(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_m(
+                      ) [Unary_m]
+                      FactorSub_c(
+                       3
+                      ) [FactorSub_c]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr_addop]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  12:08:43,391 - =====================================================================
+ERROR 12:08:43,396 - Negacija ne int vrednosti na liniji 11
+INFO  12:08:43,396 - =====================================================================
+ERROR 12:08:43,397 - Parsiranje NIJE uspesno zavrseno!

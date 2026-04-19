@@ -1,0 +1,98 @@
+INFO  15:05:40,907 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  15:05:40,949 - #2 program
+INFO  15:05:40,949 - #46 Test
+INFO  15:05:40,949 - #5 const
+INFO  15:05:40,950 - #46 int
+INFO  15:05:40,950 - #46 pi
+INFO  15:05:40,951 - #7 =
+INFO  15:05:40,951 - #43 3
+INFO  15:05:40,951 - #6 ;
+INFO  15:05:40,952 - #5 const
+INFO  15:05:40,952 - #46 bool
+INFO  15:05:40,953 - #46 b
+INFO  15:05:40,953 - #7 =
+INFO  15:05:40,953 - #44 1
+INFO  15:05:40,953 - #6 ;
+INFO  15:05:40,953 - #5 const
+INFO  15:05:40,953 - #46 char
+INFO  15:05:40,953 - #46 ch
+INFO  15:05:40,953 - #7 =
+INFO  15:05:40,953 - #45 c
+INFO  15:05:40,955 - #6 ;
+INFO  15:05:40,955 - #3 {
+INFO  15:05:40,955 - #13 void
+INFO  15:05:40,955 - #46 main
+INFO  15:05:40,956 - #11 (
+INFO  15:05:40,956 - #12 )
+INFO  15:05:40,956 - #3 {
+INFO  15:05:40,956 - #4 }
+INFO  15:05:40,957 - #4 }
+INFO  15:05:40,960 - Program(
+ Test
+  ConVarDecList_con(
+    ConVarDecList_con(
+      ConVarDecList_con(
+        ConVarDecList_e(
+        ) [ConVarDecList_e]
+        ConDecList(
+          Type(
+           int
+          ) [Type]
+          ConDec(
+           pi
+            Constant_n(
+             3
+            ) [Constant_n]
+          ) [ConDec]
+          ConDecMore_e(
+          ) [ConDecMore_e]
+        ) [ConDecList]
+      ) [ConVarDecList_con]
+      ConDecList(
+        Type(
+         bool
+        ) [Type]
+        ConDec(
+         b
+          Constant_b(
+           1
+          ) [Constant_b]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecList]
+    ) [ConVarDecList_con]
+    ConDecList(
+      Type(
+       char
+      ) [Type]
+      ConDec(
+       ch
+        Constant_c(
+         c
+        ) [Constant_c]
+      ) [ConDec]
+      ConDecMore_e(
+      ) [ConDecMore_e]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_m(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_m]
+) [Program]
+INFO  15:05:40,960 - =====================================================================
+INFO  15:05:40,960 - Parsiranje uspesno zavrseno!

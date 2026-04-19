@@ -1,0 +1,120 @@
+INFO  12:26:15,206 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  12:26:15,248 - #2 program
+INFO  12:26:15,249 - #46 test301
+INFO  12:26:15,249 - #46 set
+INFO  12:26:15,249 - #46 a
+INFO  12:26:15,250 - #6 ;
+INFO  12:26:15,250 - #3 {
+INFO  12:26:15,250 - #13 void
+INFO  12:26:15,251 - #46 main
+INFO  12:26:15,251 - #11 (
+INFO  12:26:15,251 - #12 )
+INFO  12:26:15,251 - #46 int
+INFO  12:26:15,252 - #46 x
+INFO  12:26:15,252 - #6 ;
+INFO  12:26:15,252 - #46 int
+INFO  12:26:15,252 - #46 b
+INFO  12:26:15,252 - #9 [
+INFO  12:26:15,252 - #10 ]
+INFO  12:26:15,252 - #6 ;
+INFO  12:26:15,252 - #3 {
+INFO  12:26:15,252 - #22 print
+INFO  12:26:15,253 - #11 (
+INFO  12:26:15,253 - #46 main
+INFO  12:26:15,254 - #11 (
+INFO  12:26:15,254 - #12 )
+INFO  12:26:15,276 - #12 )
+INFO  12:26:15,278 - #6 ;
+INFO  12:26:15,278 - #4 }
+INFO  12:26:15,278 - #4 }
+INFO  12:26:15,282 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       a
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             x
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_arr(
+           b
+          ) [VarDec_arr]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr_addop(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_meth(
+                        Designator_full(
+                         main
+                          DesignatorArray_e(
+                          ) [DesignatorArray_e]
+                        ) [Designator_full]
+                        ActParList_e(
+                        ) [ActParList_e]
+                      ) [FactorSub_meth]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr_addop]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  12:26:15,282 - =====================================================================
+ERROR 12:26:15,287 - Neadekvatan promenljiva main na liniji 11
+INFO  12:26:15,288 - =====================================================================
+ERROR 12:26:15,289 - Parsiranje NIJE uspesno zavrseno!

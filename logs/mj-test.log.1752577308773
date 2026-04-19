@@ -1,0 +1,72 @@
+INFO  13:01:32,209 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:01:32,253 - #2 program
+INFO  13:01:32,253 - #46 test301
+INFO  13:01:32,253 - #5 const
+INFO  13:01:32,254 - #46 int
+INFO  13:01:32,254 - #46 pi
+INFO  13:01:32,254 - #7 =
+INFO  13:01:32,254 - #43 3
+INFO  13:01:32,254 - #8 ,
+INFO  13:01:32,256 - #46 pi
+INFO  13:01:32,256 - #7 =
+INFO  13:01:32,256 - #43 4
+INFO  13:01:32,256 - #6 ;
+INFO  13:01:32,256 - #3 {
+INFO  13:01:32,257 - #13 void
+INFO  13:01:32,257 - #46 main
+INFO  13:01:32,257 - #11 (
+INFO  13:01:32,257 - #12 )
+INFO  13:01:32,257 - #3 {
+INFO  13:01:32,258 - #4 }
+INFO  13:01:32,259 - #4 }
+INFO  13:01:32,260 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_con(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    ConDecList(
+      Type(
+       int
+      ) [Type]
+      ConDec(
+       pi
+        Constant_n(
+         3
+        ) [Constant_n]
+      ) [ConDec]
+      ConDecMore_c(
+        ConDec(
+         pi
+          Constant_n(
+           4
+          ) [Constant_n]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecMore_c]
+    ) [ConDecList]
+  ) [ConVarDecList_con]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  13:01:32,270 - =====================================================================
+ERROR 13:01:32,274 - Dvostruka definicija konstante: pi na liniji 3
+INFO  13:01:32,274 - =====================================================================
+ERROR 13:01:32,275 - Parsiranje NIJE uspesno zavrseno!

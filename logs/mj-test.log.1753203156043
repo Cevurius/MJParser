@@ -1,0 +1,160 @@
+INFO  18:52:24,223 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  18:52:24,262 - #2 program
+INFO  18:52:24,262 - #46 test301
+INFO  18:52:24,262 - #46 set
+INFO  18:52:24,263 - #46 s1
+INFO  18:52:24,264 - #8 ,
+INFO  18:52:24,264 - #46 s2
+INFO  18:52:24,264 - #8 ,
+INFO  18:52:24,264 - #46 s3
+INFO  18:52:24,264 - #6 ;
+INFO  18:52:24,264 - #3 {
+INFO  18:52:24,265 - #13 void
+INFO  18:52:24,265 - #46 main
+INFO  18:52:24,266 - #11 (
+INFO  18:52:24,266 - #12 )
+INFO  18:52:24,266 - #46 int
+INFO  18:52:24,267 - #46 bodovi
+INFO  18:52:24,267 - #8 ,
+INFO  18:52:24,267 - #46 x
+INFO  18:52:24,267 - #6 ;
+INFO  18:52:24,267 - #46 int
+INFO  18:52:24,267 - #46 temp
+INFO  18:52:24,267 - #6 ;
+INFO  18:52:24,267 - #3 {
+INFO  18:52:24,267 - #46 a
+INFO  18:52:24,268 - #7 =
+INFO  18:52:24,268 - #23 new
+INFO  18:52:24,268 - #46 set
+INFO  18:52:24,269 - #9 [
+INFO  18:52:24,269 - #43 10
+INFO  18:52:24,269 - #10 ]
+INFO  18:52:24,304 - #6 ;
+INFO  18:52:24,305 - #4 }
+INFO  18:52:24,305 - #4 }
+INFO  18:52:24,311 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       s1
+      ) [VarDec_v]
+      VarDecMore_c(
+        VarDec_v(
+         s2
+        ) [VarDec_v]
+        VarDecMore_c(
+          VarDec_v(
+           s3
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecMore_c]
+      ) [VarDecMore_c]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             bodovi
+            ) [VarDec_v]
+            VarDecMore_c(
+              VarDec_v(
+               x
+              ) [VarDec_v]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecMore_c]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_v(
+           temp
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator_var(
+               a
+              ) [Designator_var]
+              Assignop(
+              ) [Assignop]
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_new_array(
+                          Type(
+                           set
+                          ) [Type]
+                          Expr(
+                            AddopTermList_term(
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FactorSub_n(
+                                     10
+                                    ) [FactorSub_n]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddopTermList_term]
+                          ) [Expr]
+                        ) [FactorSub_new_array]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  18:52:24,312 - =====================================================================
+ERROR 18:52:24,320 - Pristup nedefinisanoj promenljivi a na liniji 11
+ERROR 18:52:24,327 - Int je element a tip je rs.ac.bg.etf.pp1.ast.Type@3f49dace a curtype 3 na liniji 11
+ERROR 18:52:24,330 - Neadekvatna dodela vrednosti u promenljivu: noObj prvi: 3 drugi: rs.etf.pp1.symboltable.concepts.Struct@4566e5bd na liniji 11
+INFO  18:52:24,331 - =====================================================================
+ERROR 18:52:24,331 - Parsiranje NIJE uspesno zavrseno!

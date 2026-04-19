@@ -1,0 +1,180 @@
+INFO  15:00:50,905 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  15:00:50,991 - #2 program
+INFO  15:00:50,991 - #46 test301
+INFO  15:00:50,991 - #46 int
+INFO  15:00:50,993 - #46 a
+INFO  15:00:50,994 - #9 [
+INFO  15:00:50,994 - #10 ]
+INFO  15:00:50,995 - #6 ;
+INFO  15:00:50,995 - #3 {
+INFO  15:00:50,996 - #13 void
+INFO  15:00:50,997 - #46 main
+INFO  15:00:50,998 - #11 (
+INFO  15:00:50,998 - #12 )
+INFO  15:00:50,999 - #46 set
+INFO  15:00:51,000 - #46 s
+INFO  15:00:51,000 - #6 ;
+INFO  15:00:51,000 - #3 {
+INFO  15:00:51,001 - #46 a
+INFO  15:00:51,003 - #7 =
+INFO  15:00:51,003 - #23 new
+INFO  15:00:51,006 - #46 int
+INFO  15:00:51,006 - #9 [
+INFO  15:00:51,006 - #43 4
+INFO  15:00:51,023 - #10 ]
+INFO  15:00:51,025 - #6 ;
+INFO  15:00:51,026 - #46 a
+INFO  15:00:51,026 - #9 [
+INFO  15:00:51,027 - #46 nula
+INFO  15:00:51,027 - #10 ]
+INFO  15:00:51,027 - #7 =
+INFO  15:00:51,028 - #43 11
+INFO  15:00:51,028 - #6 ;
+INFO  15:00:51,028 - #4 }
+INFO  15:00:51,028 - #4 }
+INFO  15:00:51,035 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_e(
+    ) [ConVarDecList_e]
+    VarDecList(
+      Type(
+       int
+      ) [Type]
+      VarDec_arr(
+       a
+      ) [VarDec_arr]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_e(
+        ) [VarDecListRec_e]
+        VarDecList(
+          Type(
+           set
+          ) [Type]
+          VarDec_v(
+           s
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_r(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ss(
+            SingleStatement_d(
+              DesignatorStatement_assign(
+                Designator_var(
+                 a
+                ) [Designator_var]
+                Assignop(
+                ) [Assignop]
+                Expr(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_new_array(
+                            Type(
+                             int
+                            ) [Type]
+                            Expr(
+                              AddopTermList_term(
+                                Term(
+                                  MulopFactorList_factor(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      FactorSub_n(
+                                       4
+                                      ) [FactorSub_n]
+                                    ) [Factor]
+                                  ) [MulopFactorList_factor]
+                                ) [Term]
+                              ) [AddopTermList_term]
+                            ) [Expr]
+                          ) [FactorSub_new_array]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [Expr]
+              ) [DesignatorStatement_assign]
+            ) [SingleStatement_d]
+          ) [Statement_ss]
+        ) [StatementList_r]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator_elem(
+                DesignatorArrayName(
+                 a
+                ) [DesignatorArrayName]
+                Expr(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_var(
+                            Designator_var(
+                             nula
+                            ) [Designator_var]
+                          ) [FactorSub_var]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [Expr]
+              ) [Designator_elem]
+              Assignop(
+              ) [Assignop]
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_n(
+                         11
+                        ) [FactorSub_n]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  15:00:51,036 - =====================================================================
+ERROR 15:00:51,048 - Neadekvatan promenljiva niza a na liniji 16
+ERROR 15:00:51,048 - Pristup nedefinisanoj promenljivi nula na liniji 16
+ERROR 15:00:51,060 - Neadekvatna dodela vrednosti u promenljivu: noObj desni: 1 levi: 0 na liniji 16
+INFO  15:00:51,060 - =====================================================================
+ERROR 15:00:51,062 - Parsiranje NIJE uspesno zavrseno!

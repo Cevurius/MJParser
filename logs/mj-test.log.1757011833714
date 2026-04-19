@@ -1,0 +1,47 @@
+INFO  20:50:22,121 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  20:50:22,166 - #2 program
+INFO  20:50:22,167 - #47 testSkupoviNizovi
+INFO  20:50:22,167 - #3 {
+INFO  20:50:22,168 - #13 void
+INFO  20:50:22,168 - #47 main
+INFO  20:50:22,168 - #11 (
+INFO  20:50:22,168 - #12 )
+INFO  20:50:22,169 - #47 int
+INFO  20:50:22,170 - #47 tmp
+INFO  20:50:22,170 - #6 ;
+INFO  20:50:22,170 - #3 {
+INFO  20:50:22,171 - #47 tmp
+INFO  20:50:22,171 - #7 =
+INFO  20:50:22,171 - #44 0
+INFO  20:50:22,172 - #6 ;
+INFO  20:50:22,173 - #18 do
+INFO  20:50:22,173 - #3 {
+INFO  20:50:22,174 - #47 tmp
+INFO  20:50:22,174 - #7 =
+INFO  20:50:22,174 - #47 tmp
+INFO  20:50:22,174 - #26 +
+INFO  20:50:22,174 - #44 3
+INFO  20:50:22,176 - #6 ;
+INFO  20:50:22,176 - #14 if
+INFO  20:50:22,176 - #11 (
+INFO  20:50:22,176 - #47 temp
+INFO  20:50:22,176 - #34 >
+INFO  20:50:22,176 - #44 10
+INFO  20:50:22,177 - #12 )
+INFO  20:50:22,178 - #3 {
+INFO  20:50:22,178 - #16 break
+INFO  20:50:22,178 - #6 ;
+INFO  20:50:22,178 - #4 }
+INFO  20:50:22,179 - #4 }
+INFO  20:50:22,180 - #19 while
+INFO  20:50:22,180 - #11 (
+INFO  20:50:22,181 - #8 ,
+ERROR 20:50:22,181 - 
+Sintaksna greska na liniji 17
+INFO  20:50:22,181 - #47 tmp
+INFO  20:50:22,181 - #27 ++
+INFO  20:50:22,181 - #12 )
+INFO  20:50:22,181 - #6 ;
+INFO  20:50:22,182 - #4 }
+INFO  20:50:22,182 - #4 }
+ERROR 20:50:22,182 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 21

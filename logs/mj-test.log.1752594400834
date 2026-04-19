@@ -1,0 +1,37 @@
+INFO  17:44:54,016 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  17:44:54,067 - #2 program
+INFO  17:44:54,067 - #46 test301
+INFO  17:44:54,067 - #3 {
+INFO  17:44:54,068 - #13 void
+INFO  17:44:54,068 - #46 main
+INFO  17:44:54,068 - #11 (
+INFO  17:44:54,069 - #12 )
+INFO  17:44:54,069 - #3 {
+INFO  17:44:54,070 - #4 }
+INFO  17:44:54,070 - #4 }
+INFO  17:44:54,074 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  17:44:54,083 - =====================================================================
+INFO  17:44:54,087 - =====================================================================

@@ -1,0 +1,171 @@
+INFO  14:41:25,792 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:41:25,831 - #2 program
+INFO  14:41:25,831 - #46 test301
+INFO  14:41:25,831 - #46 int
+INFO  14:41:25,832 - #46 q
+INFO  14:41:25,834 - #6 ;
+INFO  14:41:25,834 - #46 set
+INFO  14:41:25,835 - #46 a
+INFO  14:41:25,835 - #6 ;
+INFO  14:41:25,835 - #3 {
+INFO  14:41:25,835 - #13 void
+INFO  14:41:25,835 - #46 main
+INFO  14:41:25,835 - #11 (
+INFO  14:41:25,835 - #12 )
+INFO  14:41:25,836 - #46 int
+INFO  14:41:25,836 - #46 q
+INFO  14:41:25,836 - #6 ;
+INFO  14:41:25,836 - #46 int
+INFO  14:41:25,837 - #46 b
+INFO  14:41:25,837 - #9 [
+INFO  14:41:25,837 - #10 ]
+INFO  14:41:25,837 - #6 ;
+INFO  14:41:25,837 - #3 {
+INFO  14:41:25,838 - #46 q
+INFO  14:41:25,838 - #7 =
+INFO  14:41:25,838 - #45 3
+INFO  14:41:25,838 - #6 ;
+INFO  14:41:25,839 - #22 print
+INFO  14:41:25,839 - #11 (
+INFO  14:41:25,839 - #23 new
+INFO  14:41:25,839 - #46 Class
+INFO  14:41:25,840 - #11 (
+INFO  14:41:25,840 - #12 )
+INFO  14:41:25,840 - #12 )
+INFO  14:41:25,840 - #6 ;
+INFO  14:41:25,840 - #4 }
+INFO  14:41:25,840 - #4 }
+INFO  14:41:25,843 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_var(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      VarDecList(
+        Type(
+         int
+        ) [Type]
+        VarDec_v(
+         q
+        ) [VarDec_v]
+        VarDecMore_e(
+        ) [VarDecMore_e]
+      ) [VarDecList]
+    ) [ConVarDecList_var]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       a
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             q
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_arr(
+           b
+          ) [VarDec_arr]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_r(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ss(
+            SingleStatement_d(
+              DesignatorStatement_assign(
+                Designator_var(
+                 q
+                ) [Designator_var]
+                Assignop(
+                ) [Assignop]
+                Expr(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_c(
+                           3
+                          ) [FactorSub_c]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                ) [Expr]
+              ) [DesignatorStatement_assign]
+            ) [SingleStatement_d]
+          ) [Statement_ss]
+        ) [StatementList_r]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_new_pars(
+                        Type(
+                         Class
+                        ) [Type]
+                        ActParList_e(
+                        ) [ActParList_e]
+                      ) [FactorSub_new_pars]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  14:41:25,843 - =====================================================================
+ERROR 14:41:25,848 - Nepostojeci tip: Class na liniji 12
+ERROR 14:41:25,848 - Moze samo klasni tip!  na liniji 12
+ERROR 14:41:25,854 - Deklaracija klase! curType: 0
+ curType getMembers: []
+ curType getMembersTable: 
+ fsnp getType: rs.ac.bg.etf.pp1.ast.Type@56ac3a89 na liniji 12
+INFO  14:41:25,854 - =====================================================================
+ERROR 14:41:25,854 - Parsiranje NIJE uspesno zavrseno!

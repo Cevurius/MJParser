@@ -1,0 +1,63 @@
+INFO  13:08:43,454 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:08:43,525 - #2 program
+INFO  13:08:43,525 - #46 test301
+INFO  13:08:43,525 - #3 {
+INFO  13:08:43,527 - #13 void
+INFO  13:08:43,527 - #46 main
+INFO  13:08:43,527 - #11 (
+INFO  13:08:43,528 - #12 )
+INFO  13:08:43,528 - #3 {
+INFO  13:08:43,530 - #22 print
+INFO  13:08:43,530 - #11 (
+INFO  13:08:43,530 - #28 -
+INFO  13:08:43,530 - #43 3
+INFO  13:08:43,531 - #12 )
+INFO  13:08:43,532 - #6 ;
+INFO  13:08:43,533 - #4 }
+INFO  13:08:43,533 - #4 }
+INFO  13:08:43,540 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr_addop(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_m(
+                      ) [Unary_m]
+                      FactorSub_n(
+                       3
+                      ) [FactorSub_n]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr_addop]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  13:08:43,549 - =====================================================================

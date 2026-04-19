@@ -1,0 +1,218 @@
+INFO  13:30:52,044 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:30:52,108 - #2 program
+INFO  13:30:52,108 - #46 test301
+INFO  13:30:52,108 - #3 {
+INFO  13:30:52,110 - #46 int
+INFO  13:30:52,111 - #46 square
+INFO  13:30:52,112 - #11 (
+INFO  13:30:52,112 - #46 int
+INFO  13:30:52,112 - #46 x
+INFO  13:30:52,113 - #12 )
+INFO  13:30:52,114 - #3 {
+INFO  13:30:52,115 - #20 return
+INFO  13:30:52,117 - #46 x
+INFO  13:30:52,120 - #29 *
+INFO  13:30:52,121 - #46 x
+INFO  13:30:52,122 - #6 ;
+INFO  13:30:52,124 - #4 }
+INFO  13:30:52,125 - #13 void
+INFO  13:30:52,127 - #46 main
+INFO  13:30:52,127 - #11 (
+INFO  13:30:52,127 - #12 )
+INFO  13:30:52,128 - #46 int
+INFO  13:30:52,128 - #46 a
+INFO  13:30:52,129 - #9 [
+INFO  13:30:52,129 - #10 ]
+INFO  13:30:52,129 - #6 ;
+INFO  13:30:52,130 - #46 int
+INFO  13:30:52,131 - #46 result
+INFO  13:30:52,131 - #6 ;
+INFO  13:30:52,131 - #46 int
+INFO  13:30:52,131 - #46 x
+INFO  13:30:52,132 - #6 ;
+INFO  13:30:52,132 - #46 int
+INFO  13:30:52,132 - #46 y
+INFO  13:30:52,132 - #6 ;
+INFO  13:30:52,132 - #3 {
+INFO  13:30:52,132 - #46 result
+INFO  13:30:52,133 - #7 =
+INFO  13:30:52,133 - #46 x
+INFO  13:30:52,134 - #24 union
+INFO  13:30:52,134 - #46 y
+INFO  13:30:52,135 - #6 ;
+INFO  13:30:52,135 - #4 }
+INFO  13:30:52,136 - #4 }
+INFO  13:30:52,145 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDecList_r(
+      MethodDeclList_e(
+      ) [MethodDeclList_e]
+      MethodDecl(
+        MethodSignature(
+          MethodType_t(
+            Type(
+             int
+            ) [Type]
+           square
+          ) [MethodType_t]
+          FormParsList_r(
+            FormPars_p(
+              Type(
+               int
+              ) [Type]
+             x
+            ) [FormPars_p]
+            FormParsMore_e(
+            ) [FormParsMore_e]
+          ) [FormParsList_r]
+        ) [MethodSignature]
+        VarDecListRec_e(
+        ) [VarDecListRec_e]
+        StatementList_r(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ss(
+            SingleStatement_return2(
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_mul(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_var(
+                            Designator_var(
+                             x
+                            ) [Designator_var]
+                          ) [FactorSub_var]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                      Mulop_mul(
+                      ) [Mulop_mul]
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_var(
+                          Designator_var(
+                           x
+                          ) [Designator_var]
+                        ) [FactorSub_var]
+                      ) [Factor]
+                    ) [MulopFactorList_mul]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [SingleStatement_return2]
+          ) [Statement_ss]
+        ) [StatementList_r]
+      ) [MethodDecl]
+    ) [MethodDecList_r]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_r(
+            VarDecListRec_r(
+              VarDecListRec_e(
+              ) [VarDecListRec_e]
+              VarDecList(
+                Type(
+                 int
+                ) [Type]
+                VarDec_arr(
+                 a
+                ) [VarDec_arr]
+                VarDecMore_e(
+                ) [VarDecMore_e]
+              ) [VarDecList]
+            ) [VarDecListRec_r]
+            VarDecList(
+              Type(
+               int
+              ) [Type]
+              VarDec_v(
+               result
+              ) [VarDec_v]
+              VarDecMore_e(
+              ) [VarDecMore_e]
+            ) [VarDecList]
+          ) [VarDecListRec_r]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             x
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_v(
+           y
+          ) [VarDec_v]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_d(
+            DesignatorStatement_assign(
+              Designator_var(
+               result
+              ) [Designator_var]
+              Assignop(
+              ) [Assignop]
+              Expr(
+                AddopTermList_term(
+                  Term(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_setop(
+                          Designator_var(
+                           x
+                          ) [Designator_var]
+                          Setop(
+                          ) [Setop]
+                          Designator_var(
+                           y
+                          ) [Designator_var]
+                        ) [FactorSub_setop]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                  ) [Term]
+                ) [AddopTermList_term]
+              ) [Expr]
+            ) [DesignatorStatement_assign]
+          ) [SingleStatement_d]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  13:30:52,146 - =====================================================================
+ERROR 13:30:52,188 - Set operacija nije izvrsena nad setovima na liniji 17
+ERROR 13:30:52,204 - Neadekvatna dodela vrednosti u promenljivu: resultprvi: 0 drugi: 1 na liniji 17
+INFO  13:30:52,204 - =====================================================================
+ERROR 13:30:52,205 - Parsiranje NIJE uspesno zavrseno!

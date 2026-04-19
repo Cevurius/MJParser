@@ -1,0 +1,208 @@
+INFO  14:25:00,878 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  14:25:00,909 - #2 program
+INFO  14:25:00,909 - #46 test301
+INFO  14:25:00,909 - #46 int
+INFO  14:25:00,909 - #46 q
+INFO  14:25:00,910 - #6 ;
+INFO  14:25:00,910 - #46 set
+INFO  14:25:00,911 - #46 a
+INFO  14:25:00,911 - #6 ;
+INFO  14:25:00,911 - #3 {
+INFO  14:25:00,911 - #13 void
+INFO  14:25:00,911 - #46 main
+INFO  14:25:00,912 - #11 (
+INFO  14:25:00,912 - #12 )
+INFO  14:25:00,912 - #46 int
+INFO  14:25:00,912 - #46 q
+INFO  14:25:00,912 - #6 ;
+INFO  14:25:00,913 - #46 int
+INFO  14:25:00,913 - #46 b
+INFO  14:25:00,913 - #9 [
+INFO  14:25:00,913 - #10 ]
+INFO  14:25:00,913 - #6 ;
+INFO  14:25:00,913 - #3 {
+INFO  14:25:00,923 - #22 print
+INFO  14:25:00,923 - #11 (
+INFO  14:25:00,923 - #11 (
+INFO  14:25:00,923 - #43 2
+INFO  14:25:00,923 - #26 +
+INFO  14:25:00,924 - #11 (
+INFO  14:25:00,924 - #28 -
+INFO  14:25:00,924 - #43 3
+INFO  14:25:00,925 - #12 )
+INFO  14:25:00,925 - #12 )
+INFO  14:25:00,925 - #29 *
+INFO  14:25:00,925 - #11 (
+INFO  14:25:00,926 - #46 a
+INFO  14:25:00,926 - #12 )
+INFO  14:25:00,926 - #12 )
+INFO  14:25:00,926 - #6 ;
+INFO  14:25:00,927 - #4 }
+INFO  14:25:00,927 - #4 }
+INFO  14:25:00,930 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_var(
+      ConVarDecList_e(
+      ) [ConVarDecList_e]
+      VarDecList(
+        Type(
+         int
+        ) [Type]
+        VarDec_v(
+         q
+        ) [VarDec_v]
+        VarDecMore_e(
+        ) [VarDecMore_e]
+      ) [VarDecList]
+    ) [ConVarDecList_var]
+    VarDecList(
+      Type(
+       set
+      ) [Type]
+      VarDec_v(
+       a
+      ) [VarDec_v]
+      VarDecMore_e(
+      ) [VarDecMore_e]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_r(
+          VarDecListRec_e(
+          ) [VarDecListRec_e]
+          VarDecList(
+            Type(
+             int
+            ) [Type]
+            VarDec_v(
+             q
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecList]
+        ) [VarDecListRec_r]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_arr(
+           b
+          ) [VarDec_arr]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr(
+              AddopTermList_term(
+                Term(
+                  MulopFactorList_mul(
+                    MulopFactorList_factor(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_expr(
+                          Expr(
+                            AddopTermList_add(
+                              AddopTermList_term(
+                                Term(
+                                  MulopFactorList_factor(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      FactorSub_n(
+                                       2
+                                      ) [FactorSub_n]
+                                    ) [Factor]
+                                  ) [MulopFactorList_factor]
+                                ) [Term]
+                              ) [AddopTermList_term]
+                              Addop_plus(
+                              ) [Addop_plus]
+                              Term(
+                                MulopFactorList_factor(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FactorSub_expr(
+                                      Expr(
+                                        AddopTermList_term(
+                                          Term(
+                                            MulopFactorList_factor(
+                                              Factor(
+                                                Unary_m(
+                                                ) [Unary_m]
+                                                FactorSub_n(
+                                                 3
+                                                ) [FactorSub_n]
+                                              ) [Factor]
+                                            ) [MulopFactorList_factor]
+                                          ) [Term]
+                                        ) [AddopTermList_term]
+                                      ) [Expr]
+                                    ) [FactorSub_expr]
+                                  ) [Factor]
+                                ) [MulopFactorList_factor]
+                              ) [Term]
+                            ) [AddopTermList_add]
+                          ) [Expr]
+                        ) [FactorSub_expr]
+                      ) [Factor]
+                    ) [MulopFactorList_factor]
+                    Mulop_mul(
+                    ) [Mulop_mul]
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_expr(
+                        Expr(
+                          AddopTermList_term(
+                            Term(
+                              MulopFactorList_factor(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  FactorSub_var(
+                                    Designator_var(
+                                     a
+                                    ) [Designator_var]
+                                  ) [FactorSub_var]
+                                ) [Factor]
+                              ) [MulopFactorList_factor]
+                            ) [Term]
+                          ) [AddopTermList_term]
+                        ) [Expr]
+                      ) [FactorSub_expr]
+                    ) [Factor]
+                  ) [MulopFactorList_mul]
+                ) [Term]
+              ) [AddopTermList_term]
+            ) [Expr]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  14:25:00,931 - =====================================================================
+ERROR 14:25:00,939 - Mulop operacija sa ne int vrednosti na liniji 7
+INFO  14:25:00,940 - =====================================================================
+ERROR 14:25:00,940 - Parsiranje NIJE uspesno zavrseno!

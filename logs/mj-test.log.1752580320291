@@ -1,0 +1,132 @@
+INFO  13:51:32,159 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  13:51:32,191 - #2 program
+INFO  13:51:32,191 - #46 test301
+INFO  13:51:32,192 - #5 const
+INFO  13:51:32,192 - #46 int
+INFO  13:51:32,192 - #46 pi
+INFO  13:51:32,193 - #7 =
+INFO  13:51:32,193 - #43 3
+INFO  13:51:32,193 - #6 ;
+INFO  13:51:32,193 - #5 const
+INFO  13:51:32,193 - #46 char
+INFO  13:51:32,195 - #46 g
+INFO  13:51:32,195 - #7 =
+INFO  13:51:32,195 - #45 a
+INFO  13:51:32,195 - #6 ;
+INFO  13:51:32,195 - #5 const
+INFO  13:51:32,195 - #46 bool
+INFO  13:51:32,195 - #46 x
+INFO  13:51:32,195 - #7 =
+INFO  13:51:32,195 - #44 1
+INFO  13:51:32,195 - #6 ;
+INFO  13:51:32,195 - #46 char
+INFO  13:51:32,195 - #46 Z
+INFO  13:51:32,196 - #8 ,
+INFO  13:51:32,196 - #46 y
+INFO  13:51:32,196 - #8 ,
+INFO  13:51:32,196 - #46 p
+INFO  13:51:32,196 - #9 [
+INFO  13:51:32,196 - #10 ]
+INFO  13:51:32,196 - #6 ;
+INFO  13:51:32,197 - #3 {
+INFO  13:51:32,197 - #13 void
+INFO  13:51:32,197 - #46 main
+INFO  13:51:32,197 - #11 (
+INFO  13:51:32,197 - #12 )
+INFO  13:51:32,198 - #3 {
+INFO  13:51:32,198 - #4 }
+INFO  13:51:32,198 - #4 }
+INFO  13:51:32,202 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ConVarDecList_var(
+    ConVarDecList_con(
+      ConVarDecList_con(
+        ConVarDecList_con(
+          ConVarDecList_e(
+          ) [ConVarDecList_e]
+          ConDecList(
+            Type(
+             int
+            ) [Type]
+            ConDec(
+             pi
+              Constant_n(
+               3
+              ) [Constant_n]
+            ) [ConDec]
+            ConDecMore_e(
+            ) [ConDecMore_e]
+          ) [ConDecList]
+        ) [ConVarDecList_con]
+        ConDecList(
+          Type(
+           char
+          ) [Type]
+          ConDec(
+           g
+            Constant_c(
+             a
+            ) [Constant_c]
+          ) [ConDec]
+          ConDecMore_e(
+          ) [ConDecMore_e]
+        ) [ConDecList]
+      ) [ConVarDecList_con]
+      ConDecList(
+        Type(
+         bool
+        ) [Type]
+        ConDec(
+         x
+          Constant_b(
+           1
+          ) [Constant_b]
+        ) [ConDec]
+        ConDecMore_e(
+        ) [ConDecMore_e]
+      ) [ConDecList]
+    ) [ConVarDecList_con]
+    VarDecList(
+      Type(
+       char
+      ) [Type]
+      VarDec_v(
+       Z
+      ) [VarDec_v]
+      VarDecMore_c(
+        VarDec_v(
+         y
+        ) [VarDec_v]
+        VarDecMore_c(
+          VarDec_arr(
+           p
+          ) [VarDec_arr]
+          VarDecMore_e(
+          ) [VarDecMore_e]
+        ) [VarDecMore_c]
+      ) [VarDecMore_c]
+    ) [VarDecList]
+  ) [ConVarDecList_var]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+        ) [MethodType_v]
+       main
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_e(
+      ) [VarDecListRec_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  13:51:32,202 - =====================================================================
+INFO  13:51:32,248 - =====================================================================
+INFO  13:51:32,249 - Parsiranje uspesno zavrseno!

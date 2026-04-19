@@ -1,0 +1,133 @@
+INFO  18:49:27,497 - Compiling source file: C:\Users\User\eclipse-workspace\MJCompiler\test\program.mj
+INFO  18:49:27,536 - #2 program
+INFO  18:49:27,537 - #46 Cevu
+INFO  18:49:27,537 - #3 {
+INFO  18:49:27,538 - #13 void
+INFO  18:49:27,538 - #46 main
+INFO  18:49:27,539 - #11 (
+INFO  18:49:27,539 - #12 )
+INFO  18:49:27,539 - #46 int
+INFO  18:49:27,540 - #46 a
+INFO  18:49:27,542 - #8 ,
+INFO  18:49:27,542 - #46 b
+INFO  18:49:27,542 - #6 ;
+INFO  18:49:27,542 - #3 {
+INFO  18:49:27,542 - #22 print
+INFO  18:49:27,543 - #11 (
+INFO  18:49:27,543 - #43 1
+INFO  18:49:27,543 - #26 +
+INFO  18:49:27,544 - #43 4
+INFO  18:49:27,545 - #29 *
+INFO  18:49:27,545 - #43 4
+INFO  18:49:27,546 - #26 +
+INFO  18:49:27,546 - #43 3
+INFO  18:49:27,563 - #12 )
+INFO  18:49:27,563 - #6 ;
+INFO  18:49:27,563 - #4 }
+INFO  18:49:27,564 - #4 }
+INFO  18:49:27,566 - Program(
+  ProgName(
+   Cevu
+  ) [ProgName]
+  ConVarDecList_e(
+  ) [ConVarDecList_e]
+  MethodDecList_r(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodSignature(
+        MethodType_v(
+         main
+        ) [MethodType_v]
+        FormParList_e(
+        ) [FormParList_e]
+      ) [MethodSignature]
+      VarDecListRec_r(
+        VarDecListRec_e(
+        ) [VarDecListRec_e]
+        VarDecList(
+          Type(
+           int
+          ) [Type]
+          VarDec_v(
+           a
+          ) [VarDec_v]
+          VarDecMore_c(
+            VarDec_v(
+             b
+            ) [VarDec_v]
+            VarDecMore_e(
+            ) [VarDecMore_e]
+          ) [VarDecMore_c]
+        ) [VarDecList]
+      ) [VarDecListRec_r]
+      StatementList_r(
+        StatementList_e(
+        ) [StatementList_e]
+        Statement_ss(
+          SingleStatement_print1(
+            Expr(
+              AddopTermList_add(
+                AddopTermList_add(
+                  AddopTermList_term(
+                    Term(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_n(
+                           1
+                          ) [FactorSub_n]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                    ) [Term]
+                  ) [AddopTermList_term]
+                  Addop_plus(
+                  ) [Addop_plus]
+                  Term(
+                    MulopFactorList_mul(
+                      MulopFactorList_factor(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_n(
+                           4
+                          ) [FactorSub_n]
+                        ) [Factor]
+                      ) [MulopFactorList_factor]
+                      Mulop_mul(
+                      ) [Mulop_mul]
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_n(
+                         4
+                        ) [FactorSub_n]
+                      ) [Factor]
+                    ) [MulopFactorList_mul]
+                  ) [Term]
+                ) [AddopTermList_add]
+                Addop_plus(
+                ) [Addop_plus]
+                Term(
+                  MulopFactorList_factor(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_n(
+                       3
+                      ) [FactorSub_n]
+                    ) [Factor]
+                  ) [MulopFactorList_factor]
+                ) [Term]
+              ) [AddopTermList_add]
+            ) [Expr]
+          ) [SingleStatement_print1]
+        ) [Statement_ss]
+      ) [StatementList_r]
+    ) [MethodDecl]
+  ) [MethodDecList_r]
+) [Program]
+INFO  18:49:27,567 - =====================================================================
+INFO  18:49:27,573 - =====================================================================
+INFO  18:49:27,577 - Generisanje koda uspesno zavrseno!

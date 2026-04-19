@@ -1,0 +1,343 @@
+package rs.ac.bg.etf.pp1;
+
+import java_cup.runtime.*;
+import org.apache.log4j.*;
+import rs.ac.bg.etf.pp1.ast.*;
+
+parser code {:
+
+	boolean errorDetected;
+	
+	Logger log = Logger.getLogger(getClass());
+   
+   
+    // slede redefinisani metodi za prijavu gresaka radi izmene teksta poruke
+     
+    public void report_fatal_error(String message, Object info) throws java.lang.Exception {
+      done_parsing();
+      report_error(message, info);
+    }
+  
+    public void syntax_error(Symbol cur_token) {
+        report_error("\nSintaksna greska", cur_token);
+    }
+  
+    public void unrecovered_syntax_error(Symbol cur_token) throws java.lang.Exception {
+        report_fatal_error("Fatalna greska, parsiranje se ne moze nastaviti", cur_token);
+    }
+
+    public void report_error(String message, Object info) {
+    	errorDetected = true;
+    	StringBuilder msg = new StringBuilder(message); 
+    	if (info instanceof Symbol)
+            msg.append (" na liniji ").append(((Symbol)info).left);
+        log.error(msg.toString());
+    }
+
+:}
+
+
+init with {:
+	errorDetected = false;
+:}
+
+
+scan with {:
+	Symbol s = this.getScanner().next_token();
+	if (s != null && s.value != null) 
+		log.info(s.toString() + " " + s.value.toString());
+	return s;
+:}
+
+
+terminal PROG, LBRACE, RBRACE, CONST, SEMI, ASSIGN, COMMA, LBRACKET, RBRACKET, LPAREN, RPAREN, VOID;
+terminal IF, ELSE, BREAK, CONTINUE, DO, WHILE, RETURN, READ, PRINT, NEW, UNION, MAP;
+terminal PLUS, INC, MINUS, MUL, DIVIDE, MOD, EQ, NEQ, GT, GTE, LT, LTE, AND, OR, DEC, COLON, DOT, SET;
+terminal Integer NUMBER, BOOL;
+terminal Character CHARACTER;
+terminal String IDENT;
+
+
+nonterminal Program, ConVarDecList, MethodDecList, ConDecList, VarDecList, ConDec, Constant, ConDecMore, VarDec, VarDecMore, ProgName;
+nonterminal MethodSignature, FormParsMore, FormPars, FormParsList, MethodDecl, VarDecListRec, DoTerm, ActParListStart, Else, While;
+nonterminal StatementList, Statement, DesignatorStatement, ConditionStatement, ElseSt, Assignop, ActParList, ActParMore, ActPar, Setop, Addop, Mulop, Label, Relop, Unary, Statements, SingleStatement;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct Factor, FactorSub, MulopFactorList, Term, AddopTermList, Expr, Condition, CondTermList, CondTerm, CondFactList, CondFact, Type;
+nonterminal rs.etf.pp1.symboltable.concepts.Obj Designator, DesignatorArrayName, MethodType;
+
+precedence left ELSE;
+
+
+Program ::= (Program) PROG ProgName ConVarDecList LBRACE MethodDecList RBRACE;
+
+ProgName ::= (ProgName) IDENT;
+
+
+ConVarDecList ::= (ConVarDecList_con) ConVarDecList ConDecList
+					|
+					(ConVarDecList_var) ConVarDecList VarDecList
+					|
+					(ConVarDecList_e) /* epsilon */
+					;
+
+
+/*const int x = 2, y = 3;*/
+
+ConDecList ::= (ConDecList) CONST Type ConDec ConDecMore SEMI;
+
+ConDec ::= (ConDec) IDENT ASSIGN Constant;
+
+ConDecMore ::= (ConDecMore_c) COMMA ConDec ConDecMore
+				|
+				(ConDecMore_e)
+				;
+
+Constant ::= (Constant_n) NUMBER
+			| 
+			(Constant_c) CHARACTER
+			| 
+			(Constant_b) BOOL
+			;
+
+Type ::= (Type_) IDENT
+		|
+		(Type_set) SET;
+
+
+/*	
+	VarDecl = Type ident [ʺ[ʺ ʺ]ʺ] {ʺ,ʺ ident [ʺ[ʺ ʺ]ʺ]} ʺ;ʺ.
+*/
+
+VarDecList ::= (VarDecList) Type VarDec VarDecMore SEMI; 
+
+VarDec ::= (VarDec_v) IDENT
+			|
+			(VarDec_arr) IDENT LBRACKET RBRACKET
+			;
+
+VarDecMore ::= (VarDecMore_c) COMMA VarDec VarDecMore
+				|
+				(VarDecMore_e)   
+				;
+				
+/* MethodSignature = (Type | ʺvoidʺ) ident ʺ(ʺ [FormPars] ʺ)ʺ. */
+/* FormPars = Type ident [ʺ[ʺ ʺ]ʺ] {ʺ,ʺ Type ident [ʺ[ʺ ʺ]ʺ]}. */
+/* MethodDecl = MethodSignature {VarDecl} ʺ{ʺ {Statement} ʺ}ʺ. */
+
+MethodSignature ::= (MethodSignature) MethodType LPAREN FormParsList RPAREN;
+
+MethodType ::= (MethodType_t) Type IDENT
+				|
+				(MethodType_v) VOID IDENT
+				;
+
+FormParsList ::= (FormParsList_r) FormPars FormParsMore
+					|
+					(FormParList_e)
+					;
+
+FormParsMore ::= (FormParsMore_r) COMMA FormPars FormParsMore
+				|
+				(FormParsMore_e)
+				;
+
+FormPars ::= (FormPars_p) Type IDENT
+				|
+				(FormPars_arr) Type IDENT LBRACKET RBRACKET
+				;
+
+
+				
+MethodDecList ::= (MethodDecList_r) MethodDecList MethodDecl
+					|
+					(MethodDeclList_e)
+					;				
+				
+MethodDecl ::= (MethodDecl) MethodSignature VarDecListRec LBRACE StatementList RBRACE;
+
+VarDecListRec ::= 	(VarDecListRec_r) VarDecListRec VarDecList
+					|
+					(VarDecListRec_e) /* epsilon */
+					;
+
+StatementList ::= (StatementList_r) StatementList Statement
+					|
+					(StatementList_e)
+					;
+
+Statement ::= (Statement_ss) SingleStatement
+				|
+				(Statement_s) Statements
+				;
+
+SingleStatement ::= (SingleStatement_d) DesignatorStatement SEMI
+				|
+				(SingleStatement_if) IF LPAREN ConditionStatement RPAREN Statement ElseSt
+				|
+				(SingleStatement_break) BREAK SEMI
+				|
+				(SingleStatement_continue) CONTINUE SEMI
+				|
+				(SingleStatement_return1) RETURN SEMI
+				|
+				(SingleStatement_return2) RETURN Expr SEMI
+				|
+				(SingleStatement_read) READ LPAREN Designator RPAREN SEMI
+			  	|
+			  	(SingleStatement_print1) PRINT LPAREN Expr RPAREN SEMI
+			  	|
+			  	(SingleStatement_print2) PRINT LPAREN Expr COMMA NUMBER RPAREN SEMI
+			  	|
+			  	(SingleStatement_do) DoTerm Statement While LPAREN ConditionStatement RPAREN SEMI
+			  	;
+				
+DoTerm ::= (DoTerm) DO;				
+
+While ::= (While_) WHILE;
+				
+ElseSt ::= (Else_1) Else Statement
+				|
+			(Else_2) /*eps*/
+			;
+
+Else ::= (Else_) ELSE;
+			
+Statements ::= (Statements) LBRACE StatementList RBRACE;
+		
+
+ConditionStatement ::= (ConditionStatement_c) Condition
+						|
+						(ConditionStatement_designator) Condition COMMA DesignatorStatement
+						|
+						(ConditionStatement_e)
+						;
+						
+Condition ::= (Condition) CondTermList;
+
+CondTermList ::= (CondTermList_or) CondTermList OR CondTerm
+					|
+					(CondTermList_ct) CondTerm
+					;
+CondTerm ::= (CondTerm) CondFactList;
+
+CondFactList ::= (CondFactList_and) CondFactList AND CondFact
+					|
+					(CondFactList_cf) CondFact
+					;
+					
+CondFact ::= (CondFact_expr) Expr
+				|
+				(CondFact_relop) Expr Relop Expr 
+				;
+
+DesignatorStatement ::= (DesignatorStatement_assign) Designator Assignop Expr
+						|
+						(DesignatorStatement_error) error:e
+						{: parser.report_error("Oporavak od greske u DS. Linija: " + eleft, null); :}
+						|
+						(DesignatorStatement_meth) Designator LPAREN ActParList RPAREN 
+						|
+						(DesignatorStatement_inc) Designator INC
+						|
+						(DesignatorStatement_dec) Designator DEC
+						;
+						
+ActParList ::= 		(ActParList_rec) ActParListStart ActPar ActParMore
+					|
+					(ActParList_e) ActParListStart
+					;
+
+ActParListStart ::= (ActParListStart)
+                  ; 
+
+ActParMore ::= 	(ActParMore_comma) COMMA ActPar ActParMore
+				|
+				(ActParMore_e) /* epsilon */
+				;
+				
+ActPar ::= 	(ActPar) Expr;
+
+
+
+Expr ::= (Expr) AddopTermList
+        ;     
+		 
+AddopTermList ::= 	(AddopTermList_add) AddopTermList Addop Term
+					|
+					(AddopTermList_term) Term
+					;
+   
+
+Term ::= (Term) MulopFactorList;
+
+MulopFactorList ::= (MulopFactorList_mul) MulopFactorList Mulop Factor
+					|
+					(MulopFactorList_factor) Factor
+					;
+			
+Factor ::= (Factor) Unary FactorSub;
+
+Unary ::= 	(Unary_m) MINUS
+			|
+			(Unary_e) /* epsilon */
+			;
+
+FactorSub ::= 	(FactorSub_var) Designator
+				|
+				(FactorSub_meth) Designator LPAREN ActParList RPAREN
+				|
+				(FactorSub_map) Designator MAP Designator
+				|
+				(FactorSub_setop) Designator Setop Designator
+		   		|
+		   		(FactorSub_n) NUMBER
+		   		|
+		   		(FactorSub_c) CHARACTER
+		   		|
+		   		(FactorSub_b) BOOL
+		   		|		   
+		   		(FactorSub_new_array) NEW Type LBRACKET Expr RBRACKET 
+		   		|
+		   		(FactorSub_expr) LPAREN Expr RPAREN
+		   		;
+
+
+Designator ::= (Designator_var) IDENT
+				|
+				(Designator_elem) DesignatorArrayName LBRACKET Expr RBRACKET;
+
+DesignatorArrayName ::= (DesignatorArrayName) IDENT;
+
+
+
+Label ::= (Label) IDENT;
+
+Assignop ::= (Assignop) ASSIGN;
+
+Setop ::= (Setop) UNION;
+
+Addop ::= (Addop_plus) PLUS
+		  |
+		  (Addop_minus) MINUS
+		  ;
+
+Mulop ::= (Mulop_mul) MUL
+		  |		  
+		  (Mulop_div) DIVIDE
+		  |
+		  (Mulop_mod) MOD
+		  ;
+
+Relop ::=	(Relop_eq) EQ
+			|
+			(Relop_neq) NEQ
+			|
+			(Relop_gt) GT
+			|
+			(Relop_gte) GTE
+			|
+			(Relop_lt) LT
+			|
+			(Relop_lte) LTE
+			;
+				
+
